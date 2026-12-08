@@ -48,6 +48,6 @@ A 在官方 CREMA-D 四类清单下重建配对活动窗。官方 WAV 已全部�
 | A · CREMA-D / emotion2vec | 6.62 分钟 | 960 MiB |
 | B · IEMOCAP / WavLM-Base-Plus | 28.10 分钟 | 2,328 MiB |
 
-计时取 `elapsed_s_this_run`，显存取 `peak_cuda_reserved_MiB`。表中仅计各自的特征提取，下载、Run05 重建和分类头训练另计。分类头的历史墙钟区间依据缓存与检查点记录的文件时间，见[定稿 PDF](SER_TECHNICAL_REPORT_FINAL.pdf)的复现说明。 [A 提取记录](../results/stage2/A/extraction.json) · [B 提取记录](../results/stage2/B/extraction.json)
+计时取 `elapsed_s_this_run`，显存取 `peak_cuda_reserved_MiB`。表中仅计各自的特征提取，下载、Run05 重建和分类头训练另计。分类头的历史墙钟区间依据缓存与检查点记录的文件时间，见[定稿 PDF](SER_TECHNICAL_REPORT.pdf)的复现说明。 [A 提取记录](../results/stage2/A/extraction.json) · [B 提取记录](../results/stage2/B/extraction.json)
 
 不同设备或运行库会影响复现的小数末位。发布版数值以仓库内的汇总记录为准。

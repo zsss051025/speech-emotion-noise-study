@@ -6,7 +6,7 @@
 - **提前隔离的收益取决于语料与编码器。** 在 CREMA-D / emotion2vec 上，强隔离的含噪 WA 点估计比编码后丢弃高 3.79 和 4.17 个百分点（白噪、雨声），同时同位置干净对照低 1.61 个百分点。IEMOCAP / emotion2vec 上的含噪 WA 变化为 +0.02 和 +0.21 个百分点，两种噪声的配对区间均跨过零。
 - **WavLM 的强隔离在卷积前端之后实施。** 它在位置卷积前清零重叠窗的投影帧，并屏蔽这些帧作为上下文注意力键。IEMOCAP 上强隔离后含噪 WA 低于同处理干净对照，且比编码后丢弃低 1.06 和 1.27 个百分点。这个分类结果与编码进入上下文块之前已出现的漂移相符。
 
-[定稿报告（PDF）](docs/SER_TECHNICAL_REPORT_FINAL.pdf) · [完整统计附录](docs/RESULTS_APPENDIX.md) · [分步复现说明](docs/REPRODUCTION.md)
+[定稿报告（PDF）](docs/SER_TECHNICAL_REPORT.pdf) · [完整统计附录](docs/RESULTS_APPENDIX.md) · [分步复现说明](docs/REPRODUCTION.md)
 
 ![图 1　IEMOCAP 上共同几何远端活动帧的相对 L2 漂移](figures/iemocap_layerwise_relative_l2.png)
 
