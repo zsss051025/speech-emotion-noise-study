@@ -1,0 +1,14 @@
+{
+  "verified_folds_this_run": [
+    "Fold1",
+    "Fold2",
+    "Fold3",
+    "Fold4",
+    "Fold5"
+  ],
+  "elapsed_s_this_run": 397.4356088999998,
+  "written_this_run": 4899,
+  "peak_cuda_reserved_MiB": 960.0,
+  "weight_probe_count": 60,
+  "max_forbidden_attention_probability": 0.0
+}

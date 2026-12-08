@@ -1,0 +1,4234 @@
+{
+  "complete": true,
+  "dataset": "CREMA-D",
+  "training_candidates": 4899,
+  "matched_test_recordings": 2727,
+  "training": {
+    "head": "768→256 ReLU→masked time mean→4",
+    "mode": "clean whole-utterance frames in the four non-held-out folds",
+    "optimizer": "RMSprop(momentum=0.9)",
+    "lr": 0.0001,
+    "batch_size": 64,
+    "epochs": 10,
+    "seed": 42,
+    "selection": "fixed final epoch",
+    "folds": [
+      {
+        "input_fingerprint": "3df169240614ca1821d7b7437f6823ef5e8094a41197896e9be1556eba61cda5",
+        "held_out_fold": "Fold1",
+        "seed": 42,
+        "class_names": [
+          "ANG",
+          "HAP",
+          "NEU",
+          "SAD"
+        ],
+        "training_size": 3873,
+        "test_size": 563,
+        "train_labels": {
+          "ANG": 1005,
+          "HAP": 1005,
+          "NEU": 859,
+          "SAD": 1004
+        },
+        "updates": 610,
+        "epoch_cross_entropy": [
+          0.9554950488558611,
+          0.6109096882665247,
+          0.5259746587956687,
+          0.4678060589235573,
+          0.4354756436789956,
+          0.40193092352101084,
+          0.3858134188210044,
+          0.3549676723268461,
+          0.3426120954060967,
+          0.33582598831251614
+        ],
+        "checkpoint": "fold_1_head.pt",
+        "checkpoint_sha256": "5312a50901e1d75f4988ae8a2f7f6679ce83992409a575568ba8822dedad499d",
+        "n_train_speakers": 72,
+        "n_test_speakers": 19
+      },
+      {
+        "input_fingerprint": "3df169240614ca1821d7b7437f6823ef5e8094a41197896e9be1556eba61cda5",
+        "held_out_fold": "Fold2",
+        "seed": 42,
+        "class_names": [
+          "ANG",
+          "HAP",
+          "NEU",
+          "SAD"
+        ],
+        "training_size": 3927,
+        "test_size": 559,
+        "train_labels": {
+          "ANG": 1019,
+          "HAP": 1019,
+          "NEU": 871,
+          "SAD": 1018
+        },
+        "updates": 620,
+        "epoch_cross_entropy": [
+          0.9261599881429845,
+          0.6259880639045391,
+          0.5463100012732366,
+          0.4939763103394767,
+          0.4510121298164152,
+          0.4331977286653298,
+          0.40526464047977145,
+          0.3824516045764897,
+          0.3734145469267252,
+          0.35823005072057235
+        ],
+        "checkpoint": "fold_2_head.pt",
+        "checkpoint_sha256": "d9426f5179793c15afaf39915e963752fa936cf59332655ef85fff7470598bc0",
+        "n_train_speakers": 73,
+        "n_test_speakers": 18
+      },
+      {
+        "input_fingerprint": "3df169240614ca1821d7b7437f6823ef5e8094a41197896e9be1556eba61cda5",
+        "held_out_fold": "Fold3",
+        "seed": 42,
+        "class_names": [
+          "ANG",
+          "HAP",
+          "NEU",
+          "SAD"
+        ],
+        "training_size": 3933,
+        "test_size": 564,
+        "train_labels": {
+          "ANG": 1020,
+          "HAP": 1020,
+          "NEU": 873,
+          "SAD": 1020
+        },
+        "updates": 620,
+        "epoch_cross_entropy": [
+          0.9441217169821066,
+          0.6246911773177282,
+          0.5446470693689613,
+          0.49300999257087463,
+          0.45106343013046657,
+          0.4319316942577231,
+          0.40442589770253307,
+          0.38038388118166794,
+          0.3530471146091565,
+          0.3368645887959255
+        ],
+        "checkpoint": "fold_3_head.pt",
+        "checkpoint_sha256": "ec17b68739ee6fe5132454efe76d8f916a5cab10523a3146979053a61961617f",
+        "n_train_speakers": 73,
+        "n_test_speakers": 18
+      },
+      {
+        "input_fingerprint": "3df169240614ca1821d7b7437f6823ef5e8094a41197896e9be1556eba61cda5",
+        "held_out_fold": "Fold4",
+        "seed": 42,
+        "class_names": [
+          "ANG",
+          "HAP",
+          "NEU",
+          "SAD"
+        ],
+        "training_size": 3927,
+        "test_size": 571,
+        "train_labels": {
+          "ANG": 1019,
+          "HAP": 1019,
+          "NEU": 871,
+          "SAD": 1018
+        },
+        "updates": 620,
+        "epoch_cross_entropy": [
+          0.9005636434261205,
+          0.6009250735095174,
+          0.5251012869636491,
+          0.4838676948051948,
+          0.4493456695533327,
+          0.4250096300949357,
+          0.40102851776363957,
+          0.3788400081268303,
+          0.35921472637350393,
+          0.3535415187026515
+        ],
+        "checkpoint": "fold_4_head.pt",
+        "checkpoint_sha256": "e11175638ec58bcbf76e2fc32a74a5bfe8b23e55bea40fed54dd9456b44d6229",
+        "n_train_speakers": 73,
+        "n_test_speakers": 18
+      },
+      {
+        "input_fingerprint": "3df169240614ca1821d7b7437f6823ef5e8094a41197896e9be1556eba61cda5",
+        "held_out_fold": "Fold5",
+        "seed": 42,
+        "class_names": [
+          "ANG",
+          "HAP",
+          "NEU",
+          "SAD"
+        ],
+        "training_size": 3936,
+        "test_size": 470,
+        "train_labels": {
+          "ANG": 1021,
+          "HAP": 1021,
+          "NEU": 874,
+          "SAD": 1020
+        },
+        "updates": 620,
+        "epoch_cross_entropy": [
+          0.9229537219536014,
+          0.6053867495156885,
+          0.5300186281281758,
+          0.48534691043016387,
+          0.4506344678925305,
+          0.4221467118922288,
+          0.40411029598577236,
+          0.3822057770519722,
+          0.36835278146635225,
+          0.34565303771476436
+        ],
+        "checkpoint": "fold_5_head.pt",
+        "checkpoint_sha256": "2e839661a30e1642a2be66430dde771684e863796bd5f7497971a589d9b6f40c",
+        "n_train_speakers": 73,
+        "n_test_speakers": 18
+      }
+    ],
+    "encoder_updates": 0
+  },
+  "method": {
+    "WA": "Accuracy calculated from the pooled confusion matrix.",
+    "UAR": "Unweighted mean class recall.",
+    "Macro_F1": "Unweighted mean per-class F1 from the pooled confusion matrix.",
+    "fold_std": "Sample standard deviation (ddof=1) across the five fold metrics.",
+    "confusion_matrix": "Rows are true classes; columns are predicted classes.",
+    "repeated_conditions": "Two noise draws × two positions per clip and signal. Clean rows follow the same matched four-decision convention.",
+    "logits_axes": [
+      "mode",
+      "signal",
+      "draw",
+      "position",
+      "clip",
+      "class"
+    ],
+    "class_order_scores": [
+      "ANG",
+      "HAP",
+      "NEU",
+      "SAD"
+    ],
+    "class_order_matrices": [
+      "ANG",
+      "HAP",
+      "SAD",
+      "NEU"
+    ]
+  },
+  "verification": {
+    "speaker_overlap": false,
+    "pooled_confusion_equals_sum_of_folds": true,
+    "input_fingerprint": "3df169240614ca1821d7b7437f6823ef5e8094a41197896e9be1556eba61cda5"
+  },
+  "overall": [
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "white",
+      "mode": "baseline_all",
+      "signal": "clean",
+      "test_session": "pooled",
+      "n_clips": 2727,
+      "repeats_per_clip": 4,
+      "n_decisions": 10908,
+      "class_support": {
+        "ANG": 682,
+        "HAP": 718,
+        "SAD": 755,
+        "NEU": 572
+      },
+      "WA_pct": 83.42500916758343,
+      "UAR_pct": 83.12353854782754,
+      "Macro_F1_pct": 83.21062070812488,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          2436,
+          160,
+          80,
+          52
+        ],
+        [
+          288,
+          2156,
+          276,
+          152
+        ],
+        [
+          60,
+          100,
+          2728,
+          132
+        ],
+        [
+          56,
+          120,
+          332,
+          1780
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "white",
+      "mode": "baseline_all",
+      "signal": "noisy",
+      "test_session": "pooled",
+      "n_clips": 2727,
+      "repeats_per_clip": 4,
+      "n_decisions": 10908,
+      "class_support": {
+        "ANG": 682,
+        "HAP": 718,
+        "SAD": 755,
+        "NEU": 572
+      },
+      "WA_pct": 71.47048038137147,
+      "UAR_pct": 69.38097514894572,
+      "Macro_F1_pct": 69.42100763682994,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          1841,
+          676,
+          177,
+          34
+        ],
+        [
+          84,
+          2274,
+          482,
+          32
+        ],
+        [
+          23,
+          138,
+          2834,
+          25
+        ],
+        [
+          25,
+          358,
+          1058,
+          847
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "white",
+      "mode": "post_drop",
+      "signal": "clean",
+      "test_session": "pooled",
+      "n_clips": 2727,
+      "repeats_per_clip": 4,
+      "n_decisions": 10908,
+      "class_support": {
+        "ANG": 682,
+        "HAP": 718,
+        "SAD": 755,
+        "NEU": 572
+      },
+      "WA_pct": 79.04290429042905,
+      "UAR_pct": 78.43086578155828,
+      "Macro_F1_pct": 78.51276128351184,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          2392,
+          192,
+          82,
+          62
+        ],
+        [
+          388,
+          2050,
+          286,
+          148
+        ],
+        [
+          96,
+          142,
+          2646,
+          136
+        ],
+        [
+          182,
+          196,
+          376,
+          1534
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "white",
+      "mode": "post_drop",
+      "signal": "noisy",
+      "test_session": "pooled",
+      "n_clips": 2727,
+      "repeats_per_clip": 4,
+      "n_decisions": 10908,
+      "class_support": {
+        "ANG": 682,
+        "HAP": 718,
+        "SAD": 755,
+        "NEU": 572
+      },
+      "WA_pct": 73.64319765309864,
+      "UAR_pct": 71.86194322203887,
+      "Macro_F1_pct": 71.33978172235572,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          2326,
+          317,
+          60,
+          25
+        ],
+        [
+          403,
+          2235,
+          184,
+          50
+        ],
+        [
+          130,
+          276,
+          2585,
+          29
+        ],
+        [
+          375,
+          529,
+          497,
+          887
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "white",
+      "mode": "prepos_zero_and_attention",
+      "signal": "clean",
+      "test_session": "pooled",
+      "n_clips": 2727,
+      "repeats_per_clip": 4,
+      "n_decisions": 10908,
+      "class_support": {
+        "ANG": 682,
+        "HAP": 718,
+        "SAD": 755,
+        "NEU": 572
+      },
+      "WA_pct": 77.42940960762743,
+      "UAR_pct": 76.70281082226984,
+      "Macro_F1_pct": 76.74875057541533,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          2366,
+          224,
+          76,
+          62
+        ],
+        [
+          442,
+          1990,
+          278,
+          162
+        ],
+        [
+          102,
+          144,
+          2640,
+          134
+        ],
+        [
+          190,
+          206,
+          442,
+          1450
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "white",
+      "mode": "prepos_zero_and_attention",
+      "signal": "noisy",
+      "test_session": "pooled",
+      "n_clips": 2727,
+      "repeats_per_clip": 4,
+      "n_decisions": 10908,
+      "class_support": {
+        "ANG": 682,
+        "HAP": 718,
+        "SAD": 755,
+        "NEU": 572
+      },
+      "WA_pct": 77.42940960762743,
+      "UAR_pct": 76.70281082226984,
+      "Macro_F1_pct": 76.74875057541533,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          2366,
+          224,
+          76,
+          62
+        ],
+        [
+          442,
+          1990,
+          278,
+          162
+        ],
+        [
+          102,
+          144,
+          2640,
+          134
+        ],
+        [
+          190,
+          206,
+          442,
+          1450
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "rain",
+      "mode": "baseline_all",
+      "signal": "clean",
+      "test_session": "pooled",
+      "n_clips": 2727,
+      "repeats_per_clip": 4,
+      "n_decisions": 10908,
+      "class_support": {
+        "ANG": 682,
+        "HAP": 718,
+        "SAD": 755,
+        "NEU": 572
+      },
+      "WA_pct": 83.42500916758343,
+      "UAR_pct": 83.12353854782754,
+      "Macro_F1_pct": 83.21062070812488,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          2436,
+          160,
+          80,
+          52
+        ],
+        [
+          288,
+          2156,
+          276,
+          152
+        ],
+        [
+          60,
+          100,
+          2728,
+          132
+        ],
+        [
+          56,
+          120,
+          332,
+          1780
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "rain",
+      "mode": "baseline_all",
+      "signal": "noisy",
+      "test_session": "pooled",
+      "n_clips": 2727,
+      "repeats_per_clip": 4,
+      "n_decisions": 10908,
+      "class_support": {
+        "ANG": 682,
+        "HAP": 718,
+        "SAD": 755,
+        "NEU": 572
+      },
+      "WA_pct": 73.5973597359736,
+      "UAR_pct": 71.80327786510811,
+      "Macro_F1_pct": 72.13894136464725,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          1937,
+          612,
+          148,
+          31
+        ],
+        [
+          108,
+          2332,
+          396,
+          36
+        ],
+        [
+          30,
+          184,
+          2764,
+          42
+        ],
+        [
+          39,
+          357,
+          897,
+          995
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "rain",
+      "mode": "post_drop",
+      "signal": "clean",
+      "test_session": "pooled",
+      "n_clips": 2727,
+      "repeats_per_clip": 4,
+      "n_decisions": 10908,
+      "class_support": {
+        "ANG": 682,
+        "HAP": 718,
+        "SAD": 755,
+        "NEU": 572
+      },
+      "WA_pct": 79.04290429042905,
+      "UAR_pct": 78.43086578155828,
+      "Macro_F1_pct": 78.51276128351184,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          2392,
+          192,
+          82,
+          62
+        ],
+        [
+          388,
+          2050,
+          286,
+          148
+        ],
+        [
+          96,
+          142,
+          2646,
+          136
+        ],
+        [
+          182,
+          196,
+          376,
+          1534
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "rain",
+      "mode": "post_drop",
+      "signal": "noisy",
+      "test_session": "pooled",
+      "n_clips": 2727,
+      "repeats_per_clip": 4,
+      "n_decisions": 10908,
+      "class_support": {
+        "ANG": 682,
+        "HAP": 718,
+        "SAD": 755,
+        "NEU": 572
+      },
+      "WA_pct": 73.25815914924826,
+      "UAR_pct": 71.64669078472076,
+      "Macro_F1_pct": 71.42722239487973,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          2276,
+          374,
+          51,
+          27
+        ],
+        [
+          384,
+          2283,
+          151,
+          54
+        ],
+        [
+          142,
+          357,
+          2486,
+          35
+        ],
+        [
+          387,
+          559,
+          396,
+          946
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "rain",
+      "mode": "prepos_zero_and_attention",
+      "signal": "clean",
+      "test_session": "pooled",
+      "n_clips": 2727,
+      "repeats_per_clip": 4,
+      "n_decisions": 10908,
+      "class_support": {
+        "ANG": 682,
+        "HAP": 718,
+        "SAD": 755,
+        "NEU": 572
+      },
+      "WA_pct": 77.42940960762743,
+      "UAR_pct": 76.70281082226984,
+      "Macro_F1_pct": 76.74875057541533,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          2366,
+          224,
+          76,
+          62
+        ],
+        [
+          442,
+          1990,
+          278,
+          162
+        ],
+        [
+          102,
+          144,
+          2640,
+          134
+        ],
+        [
+          190,
+          206,
+          442,
+          1450
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "rain",
+      "mode": "prepos_zero_and_attention",
+      "signal": "noisy",
+      "test_session": "pooled",
+      "n_clips": 2727,
+      "repeats_per_clip": 4,
+      "n_decisions": 10908,
+      "class_support": {
+        "ANG": 682,
+        "HAP": 718,
+        "SAD": 755,
+        "NEU": 572
+      },
+      "WA_pct": 77.42940960762743,
+      "UAR_pct": 76.70281082226984,
+      "Macro_F1_pct": 76.74875057541533,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          2366,
+          224,
+          76,
+          62
+        ],
+        [
+          442,
+          1990,
+          278,
+          162
+        ],
+        [
+          102,
+          144,
+          2640,
+          134
+        ],
+        [
+          190,
+          206,
+          442,
+          1450
+        ]
+      ]
+    }
+  ],
+  "folds": [
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "white",
+      "mode": "baseline_all",
+      "signal": "clean",
+      "test_session": "Fold1",
+      "n_clips": 563,
+      "repeats_per_clip": 4,
+      "n_decisions": 2252,
+      "class_support": {
+        "ANG": 134,
+        "HAP": 148,
+        "SAD": 151,
+        "NEU": 130
+      },
+      "WA_pct": 80.99467140319716,
+      "UAR_pct": 81.06160212417008,
+      "Macro_F1_pct": 80.82394016226304,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          484,
+          20,
+          20,
+          12
+        ],
+        [
+          88,
+          384,
+          80,
+          40
+        ],
+        [
+          20,
+          4,
+          552,
+          28
+        ],
+        [
+          8,
+          8,
+          100,
+          404
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "white",
+      "mode": "baseline_all",
+      "signal": "clean",
+      "test_session": "Fold2",
+      "n_clips": 559,
+      "repeats_per_clip": 4,
+      "n_decisions": 2236,
+      "class_support": {
+        "ANG": 149,
+        "HAP": 143,
+        "SAD": 153,
+        "NEU": 114
+      },
+      "WA_pct": 87.47763864042933,
+      "UAR_pct": 87.29388579966218,
+      "Macro_F1_pct": 87.30482299633049,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          548,
+          8,
+          24,
+          16
+        ],
+        [
+          60,
+          440,
+          52,
+          20
+        ],
+        [
+          0,
+          8,
+          572,
+          32
+        ],
+        [
+          4,
+          8,
+          48,
+          396
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "white",
+      "mode": "baseline_all",
+      "signal": "clean",
+      "test_session": "Fold3",
+      "n_clips": 564,
+      "repeats_per_clip": 4,
+      "n_decisions": 2256,
+      "class_support": {
+        "ANG": 134,
+        "HAP": 139,
+        "SAD": 166,
+        "NEU": 125
+      },
+      "WA_pct": 84.7517730496454,
+      "UAR_pct": 84.53329702359314,
+      "Macro_F1_pct": 84.39129965651702,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          512,
+          16,
+          8,
+          0
+        ],
+        [
+          80,
+          424,
+          24,
+          28
+        ],
+        [
+          12,
+          32,
+          584,
+          36
+        ],
+        [
+          28,
+          40,
+          40,
+          392
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "white",
+      "mode": "baseline_all",
+      "signal": "clean",
+      "test_session": "Fold4",
+      "n_clips": 571,
+      "repeats_per_clip": 4,
+      "n_decisions": 2284,
+      "class_support": {
+        "ANG": 150,
+        "HAP": 155,
+        "SAD": 147,
+        "NEU": 119
+      },
+      "WA_pct": 80.03502626970227,
+      "UAR_pct": 79.73513276278254,
+      "Macro_F1_pct": 79.75409774861448,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          496,
+          64,
+          20,
+          20
+        ],
+        [
+          44,
+          440,
+          92,
+          44
+        ],
+        [
+          4,
+          16,
+          552,
+          16
+        ],
+        [
+          4,
+          44,
+          88,
+          340
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "white",
+      "mode": "baseline_all",
+      "signal": "clean",
+      "test_session": "Fold5",
+      "n_clips": 470,
+      "repeats_per_clip": 4,
+      "n_decisions": 1880,
+      "class_support": {
+        "ANG": 115,
+        "HAP": 133,
+        "SAD": 138,
+        "NEU": 84
+      },
+      "WA_pct": 84.04255319148936,
+      "UAR_pct": 83.16225345973629,
+      "Macro_F1_pct": 83.63772126606916,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          396,
+          52,
+          8,
+          4
+        ],
+        [
+          16,
+          468,
+          28,
+          20
+        ],
+        [
+          24,
+          40,
+          468,
+          20
+        ],
+        [
+          12,
+          20,
+          56,
+          248
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "white",
+      "mode": "baseline_all",
+      "signal": "noisy",
+      "test_session": "Fold1",
+      "n_clips": 563,
+      "repeats_per_clip": 4,
+      "n_decisions": 2252,
+      "class_support": {
+        "ANG": 134,
+        "HAP": 148,
+        "SAD": 151,
+        "NEU": 130
+      },
+      "WA_pct": 68.82770870337478,
+      "UAR_pct": 67.66000412122038,
+      "Macro_F1_pct": 67.6045176819564,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          344,
+          134,
+          46,
+          12
+        ],
+        [
+          25,
+          430,
+          134,
+          3
+        ],
+        [
+          3,
+          18,
+          576,
+          7
+        ],
+        [
+          5,
+          50,
+          265,
+          200
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "white",
+      "mode": "baseline_all",
+      "signal": "noisy",
+      "test_session": "Fold2",
+      "n_clips": 559,
+      "repeats_per_clip": 4,
+      "n_decisions": 2236,
+      "class_support": {
+        "ANG": 149,
+        "HAP": 143,
+        "SAD": 153,
+        "NEU": 114
+      },
+      "WA_pct": 75.31305903398926,
+      "UAR_pct": 73.39975101126586,
+      "Macro_F1_pct": 73.90309692843444,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          439,
+          96,
+          53,
+          8
+        ],
+        [
+          24,
+          442,
+          102,
+          4
+        ],
+        [
+          0,
+          13,
+          598,
+          1
+        ],
+        [
+          5,
+          33,
+          213,
+          205
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "white",
+      "mode": "baseline_all",
+      "signal": "noisy",
+      "test_session": "Fold3",
+      "n_clips": 564,
+      "repeats_per_clip": 4,
+      "n_decisions": 2256,
+      "class_support": {
+        "ANG": 134,
+        "HAP": 139,
+        "SAD": 166,
+        "NEU": 125
+      },
+      "WA_pct": 74.822695035461,
+      "UAR_pct": 72.90094358967062,
+      "Macro_F1_pct": 72.36308186170535,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          388,
+          123,
+          21,
+          4
+        ],
+        [
+          17,
+          492,
+          41,
+          6
+        ],
+        [
+          2,
+          32,
+          625,
+          5
+        ],
+        [
+          11,
+          132,
+          174,
+          183
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "white",
+      "mode": "baseline_all",
+      "signal": "noisy",
+      "test_session": "Fold4",
+      "n_clips": 571,
+      "repeats_per_clip": 4,
+      "n_decisions": 2284,
+      "class_support": {
+        "ANG": 150,
+        "HAP": 155,
+        "SAD": 147,
+        "NEU": 119
+      },
+      "WA_pct": 66.24343257443083,
+      "UAR_pct": 64.31629264609069,
+      "Macro_F1_pct": 63.39794452864025,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          377,
+          169,
+          46,
+          8
+        ],
+        [
+          12,
+          452,
+          147,
+          9
+        ],
+        [
+          4,
+          26,
+          554,
+          4
+        ],
+        [
+          1,
+          97,
+          248,
+          130
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "white",
+      "mode": "baseline_all",
+      "signal": "noisy",
+      "test_session": "Fold5",
+      "n_clips": 470,
+      "repeats_per_clip": 4,
+      "n_decisions": 1880,
+      "class_support": {
+        "ANG": 115,
+        "HAP": 133,
+        "SAD": 138,
+        "NEU": 84
+      },
+      "WA_pct": 72.3936170212766,
+      "UAR_pct": 68.82910401002506,
+      "Macro_F1_pct": 69.7477839350546,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          293,
+          154,
+          11,
+          2
+        ],
+        [
+          6,
+          458,
+          58,
+          10
+        ],
+        [
+          14,
+          49,
+          481,
+          8
+        ],
+        [
+          3,
+          46,
+          158,
+          129
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "white",
+      "mode": "post_drop",
+      "signal": "clean",
+      "test_session": "Fold1",
+      "n_clips": 563,
+      "repeats_per_clip": 4,
+      "n_decisions": 2252,
+      "class_support": {
+        "ANG": 134,
+        "HAP": 148,
+        "SAD": 151,
+        "NEU": 130
+      },
+      "WA_pct": 76.90941385435168,
+      "UAR_pct": 76.91448051559743,
+      "Macro_F1_pct": 76.50214770770727,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          478,
+          30,
+          18,
+          10
+        ],
+        [
+          110,
+          352,
+          90,
+          40
+        ],
+        [
+          20,
+          12,
+          540,
+          32
+        ],
+        [
+          36,
+          8,
+          114,
+          362
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "white",
+      "mode": "post_drop",
+      "signal": "clean",
+      "test_session": "Fold2",
+      "n_clips": 559,
+      "repeats_per_clip": 4,
+      "n_decisions": 2236,
+      "class_support": {
+        "ANG": 149,
+        "HAP": 143,
+        "SAD": 153,
+        "NEU": 114
+      },
+      "WA_pct": 81.3953488372093,
+      "UAR_pct": 80.81138231872227,
+      "Macro_F1_pct": 80.94103652157895,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          520,
+          26,
+          30,
+          20
+        ],
+        [
+          86,
+          410,
+          54,
+          22
+        ],
+        [
+          6,
+          16,
+          552,
+          38
+        ],
+        [
+          30,
+          22,
+          66,
+          338
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "white",
+      "mode": "post_drop",
+      "signal": "clean",
+      "test_session": "Fold3",
+      "n_clips": 564,
+      "repeats_per_clip": 4,
+      "n_decisions": 2256,
+      "class_support": {
+        "ANG": 134,
+        "HAP": 139,
+        "SAD": 166,
+        "NEU": 125
+      },
+      "WA_pct": 78.54609929078015,
+      "UAR_pct": 78.08628403876432,
+      "Macro_F1_pct": 77.86427965454115,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          498,
+          20,
+          8,
+          10
+        ],
+        [
+          100,
+          402,
+          26,
+          28
+        ],
+        [
+          24,
+          58,
+          552,
+          30
+        ],
+        [
+          74,
+          62,
+          44,
+          320
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "white",
+      "mode": "post_drop",
+      "signal": "clean",
+      "test_session": "Fold4",
+      "n_clips": 571,
+      "repeats_per_clip": 4,
+      "n_decisions": 2284,
+      "class_support": {
+        "ANG": 150,
+        "HAP": 155,
+        "SAD": 147,
+        "NEU": 119
+      },
+      "WA_pct": 76.97022767075306,
+      "UAR_pct": 76.28507532045077,
+      "Macro_F1_pct": 76.30344076389693,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          496,
+          68,
+          18,
+          18
+        ],
+        [
+          64,
+          428,
+          90,
+          38
+        ],
+        [
+          12,
+          22,
+          544,
+          10
+        ],
+        [
+          22,
+          70,
+          94,
+          290
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "white",
+      "mode": "post_drop",
+      "signal": "clean",
+      "test_session": "Fold5",
+      "n_clips": 470,
+      "repeats_per_clip": 4,
+      "n_decisions": 1880,
+      "class_support": {
+        "ANG": 115,
+        "HAP": 133,
+        "SAD": 138,
+        "NEU": 84
+      },
+      "WA_pct": 81.91489361702128,
+      "UAR_pct": 80.67110711561511,
+      "Macro_F1_pct": 81.0777216400256,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          400,
+          48,
+          8,
+          4
+        ],
+        [
+          28,
+          458,
+          26,
+          20
+        ],
+        [
+          34,
+          34,
+          458,
+          26
+        ],
+        [
+          20,
+          34,
+          58,
+          224
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "white",
+      "mode": "post_drop",
+      "signal": "noisy",
+      "test_session": "Fold1",
+      "n_clips": 563,
+      "repeats_per_clip": 4,
+      "n_decisions": 2252,
+      "class_support": {
+        "ANG": 134,
+        "HAP": 148,
+        "SAD": 151,
+        "NEU": 130
+      },
+      "WA_pct": 72.11367673179396,
+      "UAR_pct": 71.51473164186913,
+      "Macro_F1_pct": 70.31740206520676,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          484,
+          29,
+          16,
+          7
+        ],
+        [
+          136,
+          378,
+          67,
+          11
+        ],
+        [
+          26,
+          23,
+          547,
+          8
+        ],
+        [
+          93,
+          55,
+          157,
+          215
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "white",
+      "mode": "post_drop",
+      "signal": "noisy",
+      "test_session": "Fold2",
+      "n_clips": 559,
+      "repeats_per_clip": 4,
+      "n_decisions": 2236,
+      "class_support": {
+        "ANG": 149,
+        "HAP": 143,
+        "SAD": 153,
+        "NEU": 114
+      },
+      "WA_pct": 77.14669051878354,
+      "UAR_pct": 75.32721417371665,
+      "Macro_F1_pct": 75.39612671994345,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          493,
+          68,
+          25,
+          10
+        ],
+        [
+          73,
+          451,
+          43,
+          5
+        ],
+        [
+          9,
+          34,
+          564,
+          5
+        ],
+        [
+          56,
+          74,
+          109,
+          217
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "white",
+      "mode": "post_drop",
+      "signal": "noisy",
+      "test_session": "Fold3",
+      "n_clips": 564,
+      "repeats_per_clip": 4,
+      "n_decisions": 2256,
+      "class_support": {
+        "ANG": 134,
+        "HAP": 139,
+        "SAD": 166,
+        "NEU": 125
+      },
+      "WA_pct": 70.92198581560284,
+      "UAR_pct": 69.78770975666868,
+      "Macro_F1_pct": 68.1935691642222,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          482,
+          44,
+          8,
+          2
+        ],
+        [
+          93,
+          446,
+          6,
+          11
+        ],
+        [
+          32,
+          112,
+          514,
+          6
+        ],
+        [
+          127,
+          165,
+          50,
+          158
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "white",
+      "mode": "post_drop",
+      "signal": "noisy",
+      "test_session": "Fold4",
+      "n_clips": 571,
+      "repeats_per_clip": 4,
+      "n_decisions": 2284,
+      "class_support": {
+        "ANG": 150,
+        "HAP": 155,
+        "SAD": 147,
+        "NEU": 119
+      },
+      "WA_pct": 72.94220665499124,
+      "UAR_pct": 70.87107746324335,
+      "Macro_F1_pct": 69.86588214710531,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          504,
+          86,
+          6,
+          4
+        ],
+        [
+          66,
+          485,
+          55,
+          14
+        ],
+        [
+          17,
+          43,
+          524,
+          4
+        ],
+        [
+          56,
+          153,
+          114,
+          153
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "white",
+      "mode": "post_drop",
+      "signal": "noisy",
+      "test_session": "Fold5",
+      "n_clips": 470,
+      "repeats_per_clip": 4,
+      "n_decisions": 1880,
+      "class_support": {
+        "ANG": 115,
+        "HAP": 133,
+        "SAD": 138,
+        "NEU": 84
+      },
+      "WA_pct": 75.42553191489361,
+      "UAR_pct": 72.5103519668737,
+      "Macro_F1_pct": 73.07657601222625,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          363,
+          90,
+          5,
+          2
+        ],
+        [
+          35,
+          475,
+          13,
+          9
+        ],
+        [
+          46,
+          64,
+          436,
+          6
+        ],
+        [
+          43,
+          82,
+          67,
+          144
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "white",
+      "mode": "prepos_zero_and_attention",
+      "signal": "clean",
+      "test_session": "Fold1",
+      "n_clips": 563,
+      "repeats_per_clip": 4,
+      "n_decisions": 2252,
+      "class_support": {
+        "ANG": 134,
+        "HAP": 148,
+        "SAD": 151,
+        "NEU": 130
+      },
+      "WA_pct": 74.77797513321492,
+      "UAR_pct": 74.67170719011679,
+      "Macro_F1_pct": 74.14186064242739,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          470,
+          34,
+          16,
+          16
+        ],
+        [
+          130,
+          336,
+          84,
+          42
+        ],
+        [
+          24,
+          10,
+          546,
+          24
+        ],
+        [
+          36,
+          10,
+          142,
+          332
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "white",
+      "mode": "prepos_zero_and_attention",
+      "signal": "clean",
+      "test_session": "Fold2",
+      "n_clips": 559,
+      "repeats_per_clip": 4,
+      "n_decisions": 2236,
+      "class_support": {
+        "ANG": 149,
+        "HAP": 143,
+        "SAD": 153,
+        "NEU": 114
+      },
+      "WA_pct": 79.96422182468694,
+      "UAR_pct": 79.18531875380422,
+      "Macro_F1_pct": 79.37071183533449,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          520,
+          28,
+          28,
+          20
+        ],
+        [
+          82,
+          406,
+          62,
+          22
+        ],
+        [
+          12,
+          20,
+          546,
+          34
+        ],
+        [
+          38,
+          30,
+          72,
+          316
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "white",
+      "mode": "prepos_zero_and_attention",
+      "signal": "clean",
+      "test_session": "Fold3",
+      "n_clips": 564,
+      "repeats_per_clip": 4,
+      "n_decisions": 2256,
+      "class_support": {
+        "ANG": 134,
+        "HAP": 139,
+        "SAD": 166,
+        "NEU": 125
+      },
+      "WA_pct": 77.12765957446808,
+      "UAR_pct": 76.51291781536109,
+      "Macro_F1_pct": 76.30546769069764,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          486,
+          30,
+          10,
+          10
+        ],
+        [
+          112,
+          390,
+          26,
+          28
+        ],
+        [
+          20,
+          52,
+          558,
+          34
+        ],
+        [
+          76,
+          60,
+          58,
+          306
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "white",
+      "mode": "prepos_zero_and_attention",
+      "signal": "clean",
+      "test_session": "Fold4",
+      "n_clips": 571,
+      "repeats_per_clip": 4,
+      "n_decisions": 2284,
+      "class_support": {
+        "ANG": 150,
+        "HAP": 155,
+        "SAD": 147,
+        "NEU": 119
+      },
+      "WA_pct": 75.4816112084063,
+      "UAR_pct": 74.66136131872103,
+      "Macro_F1_pct": 74.61479862755411,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          496,
+          74,
+          18,
+          12
+        ],
+        [
+          86,
+          418,
+          76,
+          40
+        ],
+        [
+          8,
+          28,
+          540,
+          12
+        ],
+        [
+          22,
+          74,
+          110,
+          270
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "white",
+      "mode": "prepos_zero_and_attention",
+      "signal": "clean",
+      "test_session": "Fold5",
+      "n_clips": 470,
+      "repeats_per_clip": 4,
+      "n_decisions": 1880,
+      "class_support": {
+        "ANG": 115,
+        "HAP": 133,
+        "SAD": 138,
+        "NEU": 84
+      },
+      "WA_pct": 80.31914893617021,
+      "UAR_pct": 79.28564618066906,
+      "Macro_F1_pct": 79.56625915961276,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          394,
+          58,
+          4,
+          4
+        ],
+        [
+          32,
+          440,
+          30,
+          30
+        ],
+        [
+          38,
+          34,
+          450,
+          30
+        ],
+        [
+          18,
+          32,
+          60,
+          226
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "white",
+      "mode": "prepos_zero_and_attention",
+      "signal": "noisy",
+      "test_session": "Fold1",
+      "n_clips": 563,
+      "repeats_per_clip": 4,
+      "n_decisions": 2252,
+      "class_support": {
+        "ANG": 134,
+        "HAP": 148,
+        "SAD": 151,
+        "NEU": 130
+      },
+      "WA_pct": 74.77797513321492,
+      "UAR_pct": 74.67170719011679,
+      "Macro_F1_pct": 74.14186064242739,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          470,
+          34,
+          16,
+          16
+        ],
+        [
+          130,
+          336,
+          84,
+          42
+        ],
+        [
+          24,
+          10,
+          546,
+          24
+        ],
+        [
+          36,
+          10,
+          142,
+          332
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "white",
+      "mode": "prepos_zero_and_attention",
+      "signal": "noisy",
+      "test_session": "Fold2",
+      "n_clips": 559,
+      "repeats_per_clip": 4,
+      "n_decisions": 2236,
+      "class_support": {
+        "ANG": 149,
+        "HAP": 143,
+        "SAD": 153,
+        "NEU": 114
+      },
+      "WA_pct": 79.96422182468694,
+      "UAR_pct": 79.18531875380422,
+      "Macro_F1_pct": 79.37071183533449,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          520,
+          28,
+          28,
+          20
+        ],
+        [
+          82,
+          406,
+          62,
+          22
+        ],
+        [
+          12,
+          20,
+          546,
+          34
+        ],
+        [
+          38,
+          30,
+          72,
+          316
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "white",
+      "mode": "prepos_zero_and_attention",
+      "signal": "noisy",
+      "test_session": "Fold3",
+      "n_clips": 564,
+      "repeats_per_clip": 4,
+      "n_decisions": 2256,
+      "class_support": {
+        "ANG": 134,
+        "HAP": 139,
+        "SAD": 166,
+        "NEU": 125
+      },
+      "WA_pct": 77.12765957446808,
+      "UAR_pct": 76.51291781536109,
+      "Macro_F1_pct": 76.30546769069764,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          486,
+          30,
+          10,
+          10
+        ],
+        [
+          112,
+          390,
+          26,
+          28
+        ],
+        [
+          20,
+          52,
+          558,
+          34
+        ],
+        [
+          76,
+          60,
+          58,
+          306
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "white",
+      "mode": "prepos_zero_and_attention",
+      "signal": "noisy",
+      "test_session": "Fold4",
+      "n_clips": 571,
+      "repeats_per_clip": 4,
+      "n_decisions": 2284,
+      "class_support": {
+        "ANG": 150,
+        "HAP": 155,
+        "SAD": 147,
+        "NEU": 119
+      },
+      "WA_pct": 75.4816112084063,
+      "UAR_pct": 74.66136131872103,
+      "Macro_F1_pct": 74.61479862755411,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          496,
+          74,
+          18,
+          12
+        ],
+        [
+          86,
+          418,
+          76,
+          40
+        ],
+        [
+          8,
+          28,
+          540,
+          12
+        ],
+        [
+          22,
+          74,
+          110,
+          270
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "white",
+      "mode": "prepos_zero_and_attention",
+      "signal": "noisy",
+      "test_session": "Fold5",
+      "n_clips": 470,
+      "repeats_per_clip": 4,
+      "n_decisions": 1880,
+      "class_support": {
+        "ANG": 115,
+        "HAP": 133,
+        "SAD": 138,
+        "NEU": 84
+      },
+      "WA_pct": 80.31914893617021,
+      "UAR_pct": 79.28564618066906,
+      "Macro_F1_pct": 79.56625915961276,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          394,
+          58,
+          4,
+          4
+        ],
+        [
+          32,
+          440,
+          30,
+          30
+        ],
+        [
+          38,
+          34,
+          450,
+          30
+        ],
+        [
+          18,
+          32,
+          60,
+          226
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "rain",
+      "mode": "baseline_all",
+      "signal": "clean",
+      "test_session": "Fold1",
+      "n_clips": 563,
+      "repeats_per_clip": 4,
+      "n_decisions": 2252,
+      "class_support": {
+        "ANG": 134,
+        "HAP": 148,
+        "SAD": 151,
+        "NEU": 130
+      },
+      "WA_pct": 80.99467140319716,
+      "UAR_pct": 81.06160212417008,
+      "Macro_F1_pct": 80.82394016226304,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          484,
+          20,
+          20,
+          12
+        ],
+        [
+          88,
+          384,
+          80,
+          40
+        ],
+        [
+          20,
+          4,
+          552,
+          28
+        ],
+        [
+          8,
+          8,
+          100,
+          404
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "rain",
+      "mode": "baseline_all",
+      "signal": "clean",
+      "test_session": "Fold2",
+      "n_clips": 559,
+      "repeats_per_clip": 4,
+      "n_decisions": 2236,
+      "class_support": {
+        "ANG": 149,
+        "HAP": 143,
+        "SAD": 153,
+        "NEU": 114
+      },
+      "WA_pct": 87.47763864042933,
+      "UAR_pct": 87.29388579966218,
+      "Macro_F1_pct": 87.30482299633049,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          548,
+          8,
+          24,
+          16
+        ],
+        [
+          60,
+          440,
+          52,
+          20
+        ],
+        [
+          0,
+          8,
+          572,
+          32
+        ],
+        [
+          4,
+          8,
+          48,
+          396
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "rain",
+      "mode": "baseline_all",
+      "signal": "clean",
+      "test_session": "Fold3",
+      "n_clips": 564,
+      "repeats_per_clip": 4,
+      "n_decisions": 2256,
+      "class_support": {
+        "ANG": 134,
+        "HAP": 139,
+        "SAD": 166,
+        "NEU": 125
+      },
+      "WA_pct": 84.7517730496454,
+      "UAR_pct": 84.53329702359314,
+      "Macro_F1_pct": 84.39129965651702,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          512,
+          16,
+          8,
+          0
+        ],
+        [
+          80,
+          424,
+          24,
+          28
+        ],
+        [
+          12,
+          32,
+          584,
+          36
+        ],
+        [
+          28,
+          40,
+          40,
+          392
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "rain",
+      "mode": "baseline_all",
+      "signal": "clean",
+      "test_session": "Fold4",
+      "n_clips": 571,
+      "repeats_per_clip": 4,
+      "n_decisions": 2284,
+      "class_support": {
+        "ANG": 150,
+        "HAP": 155,
+        "SAD": 147,
+        "NEU": 119
+      },
+      "WA_pct": 80.03502626970227,
+      "UAR_pct": 79.73513276278254,
+      "Macro_F1_pct": 79.75409774861448,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          496,
+          64,
+          20,
+          20
+        ],
+        [
+          44,
+          440,
+          92,
+          44
+        ],
+        [
+          4,
+          16,
+          552,
+          16
+        ],
+        [
+          4,
+          44,
+          88,
+          340
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "rain",
+      "mode": "baseline_all",
+      "signal": "clean",
+      "test_session": "Fold5",
+      "n_clips": 470,
+      "repeats_per_clip": 4,
+      "n_decisions": 1880,
+      "class_support": {
+        "ANG": 115,
+        "HAP": 133,
+        "SAD": 138,
+        "NEU": 84
+      },
+      "WA_pct": 84.04255319148936,
+      "UAR_pct": 83.16225345973629,
+      "Macro_F1_pct": 83.63772126606916,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          396,
+          52,
+          8,
+          4
+        ],
+        [
+          16,
+          468,
+          28,
+          20
+        ],
+        [
+          24,
+          40,
+          468,
+          20
+        ],
+        [
+          12,
+          20,
+          56,
+          248
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "rain",
+      "mode": "baseline_all",
+      "signal": "noisy",
+      "test_session": "Fold1",
+      "n_clips": 563,
+      "repeats_per_clip": 4,
+      "n_decisions": 2252,
+      "class_support": {
+        "ANG": 134,
+        "HAP": 148,
+        "SAD": 151,
+        "NEU": 130
+      },
+      "WA_pct": 71.71403197158082,
+      "UAR_pct": 70.76076517273883,
+      "Macro_F1_pct": 71.02347856968846,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          365,
+          126,
+          35,
+          10
+        ],
+        [
+          34,
+          445,
+          109,
+          4
+        ],
+        [
+          6,
+          26,
+          562,
+          10
+        ],
+        [
+          8,
+          43,
+          226,
+          243
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "rain",
+      "mode": "baseline_all",
+      "signal": "noisy",
+      "test_session": "Fold2",
+      "n_clips": 559,
+      "repeats_per_clip": 4,
+      "n_decisions": 2236,
+      "class_support": {
+        "ANG": 149,
+        "HAP": 143,
+        "SAD": 153,
+        "NEU": 114
+      },
+      "WA_pct": 77.95169946332737,
+      "UAR_pct": 76.25065903072532,
+      "Macro_F1_pct": 76.87619755074961,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          463,
+          77,
+          47,
+          9
+        ],
+        [
+          28,
+          455,
+          86,
+          3
+        ],
+        [
+          0,
+          15,
+          593,
+          4
+        ],
+        [
+          5,
+          34,
+          185,
+          232
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "rain",
+      "mode": "baseline_all",
+      "signal": "noisy",
+      "test_session": "Fold3",
+      "n_clips": 564,
+      "repeats_per_clip": 4,
+      "n_decisions": 2256,
+      "class_support": {
+        "ANG": 134,
+        "HAP": 139,
+        "SAD": 166,
+        "NEU": 125
+      },
+      "WA_pct": 75.88652482269504,
+      "UAR_pct": 74.50257008922623,
+      "Macro_F1_pct": 74.39291076626007,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          414,
+          102,
+          16,
+          4
+        ],
+        [
+          26,
+          493,
+          29,
+          8
+        ],
+        [
+          5,
+          60,
+          585,
+          14
+        ],
+        [
+          13,
+          131,
+          136,
+          220
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "rain",
+      "mode": "baseline_all",
+      "signal": "noisy",
+      "test_session": "Fold4",
+      "n_clips": 571,
+      "repeats_per_clip": 4,
+      "n_decisions": 2284,
+      "class_support": {
+        "ANG": 150,
+        "HAP": 155,
+        "SAD": 147,
+        "NEU": 119
+      },
+      "WA_pct": 69.13309982486865,
+      "UAR_pct": 67.3701625811615,
+      "Macro_F1_pct": 66.93417588458726,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          391,
+          162,
+          41,
+          6
+        ],
+        [
+          13,
+          475,
+          122,
+          10
+        ],
+        [
+          4,
+          28,
+          552,
+          4
+        ],
+        [
+          6,
+          102,
+          207,
+          161
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "rain",
+      "mode": "baseline_all",
+      "signal": "noisy",
+      "test_session": "Fold5",
+      "n_clips": 470,
+      "repeats_per_clip": 4,
+      "n_decisions": 1880,
+      "class_support": {
+        "ANG": 115,
+        "HAP": 133,
+        "SAD": 138,
+        "NEU": 84
+      },
+      "WA_pct": 73.35106382978724,
+      "UAR_pct": 70.04532390759508,
+      "Macro_F1_pct": 71.03765431059196,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          304,
+          145,
+          9,
+          2
+        ],
+        [
+          7,
+          464,
+          50,
+          11
+        ],
+        [
+          15,
+          55,
+          472,
+          10
+        ],
+        [
+          7,
+          47,
+          143,
+          139
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "rain",
+      "mode": "post_drop",
+      "signal": "clean",
+      "test_session": "Fold1",
+      "n_clips": 563,
+      "repeats_per_clip": 4,
+      "n_decisions": 2252,
+      "class_support": {
+        "ANG": 134,
+        "HAP": 148,
+        "SAD": 151,
+        "NEU": 130
+      },
+      "WA_pct": 76.90941385435168,
+      "UAR_pct": 76.91448051559743,
+      "Macro_F1_pct": 76.50214770770727,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          478,
+          30,
+          18,
+          10
+        ],
+        [
+          110,
+          352,
+          90,
+          40
+        ],
+        [
+          20,
+          12,
+          540,
+          32
+        ],
+        [
+          36,
+          8,
+          114,
+          362
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "rain",
+      "mode": "post_drop",
+      "signal": "clean",
+      "test_session": "Fold2",
+      "n_clips": 559,
+      "repeats_per_clip": 4,
+      "n_decisions": 2236,
+      "class_support": {
+        "ANG": 149,
+        "HAP": 143,
+        "SAD": 153,
+        "NEU": 114
+      },
+      "WA_pct": 81.3953488372093,
+      "UAR_pct": 80.81138231872227,
+      "Macro_F1_pct": 80.94103652157895,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          520,
+          26,
+          30,
+          20
+        ],
+        [
+          86,
+          410,
+          54,
+          22
+        ],
+        [
+          6,
+          16,
+          552,
+          38
+        ],
+        [
+          30,
+          22,
+          66,
+          338
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "rain",
+      "mode": "post_drop",
+      "signal": "clean",
+      "test_session": "Fold3",
+      "n_clips": 564,
+      "repeats_per_clip": 4,
+      "n_decisions": 2256,
+      "class_support": {
+        "ANG": 134,
+        "HAP": 139,
+        "SAD": 166,
+        "NEU": 125
+      },
+      "WA_pct": 78.54609929078015,
+      "UAR_pct": 78.08628403876432,
+      "Macro_F1_pct": 77.86427965454115,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          498,
+          20,
+          8,
+          10
+        ],
+        [
+          100,
+          402,
+          26,
+          28
+        ],
+        [
+          24,
+          58,
+          552,
+          30
+        ],
+        [
+          74,
+          62,
+          44,
+          320
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "rain",
+      "mode": "post_drop",
+      "signal": "clean",
+      "test_session": "Fold4",
+      "n_clips": 571,
+      "repeats_per_clip": 4,
+      "n_decisions": 2284,
+      "class_support": {
+        "ANG": 150,
+        "HAP": 155,
+        "SAD": 147,
+        "NEU": 119
+      },
+      "WA_pct": 76.97022767075306,
+      "UAR_pct": 76.28507532045077,
+      "Macro_F1_pct": 76.30344076389693,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          496,
+          68,
+          18,
+          18
+        ],
+        [
+          64,
+          428,
+          90,
+          38
+        ],
+        [
+          12,
+          22,
+          544,
+          10
+        ],
+        [
+          22,
+          70,
+          94,
+          290
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "rain",
+      "mode": "post_drop",
+      "signal": "clean",
+      "test_session": "Fold5",
+      "n_clips": 470,
+      "repeats_per_clip": 4,
+      "n_decisions": 1880,
+      "class_support": {
+        "ANG": 115,
+        "HAP": 133,
+        "SAD": 138,
+        "NEU": 84
+      },
+      "WA_pct": 81.91489361702128,
+      "UAR_pct": 80.67110711561511,
+      "Macro_F1_pct": 81.0777216400256,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          400,
+          48,
+          8,
+          4
+        ],
+        [
+          28,
+          458,
+          26,
+          20
+        ],
+        [
+          34,
+          34,
+          458,
+          26
+        ],
+        [
+          20,
+          34,
+          58,
+          224
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "rain",
+      "mode": "post_drop",
+      "signal": "noisy",
+      "test_session": "Fold1",
+      "n_clips": 563,
+      "repeats_per_clip": 4,
+      "n_decisions": 2252,
+      "class_support": {
+        "ANG": 134,
+        "HAP": 148,
+        "SAD": 151,
+        "NEU": 130
+      },
+      "WA_pct": 72.42451154529307,
+      "UAR_pct": 71.90205514143565,
+      "Macro_F1_pct": 71.06157564613785,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          476,
+          43,
+          12,
+          5
+        ],
+        [
+          130,
+          385,
+          65,
+          12
+        ],
+        [
+          34,
+          31,
+          535,
+          4
+        ],
+        [
+          89,
+          69,
+          127,
+          235
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "rain",
+      "mode": "post_drop",
+      "signal": "noisy",
+      "test_session": "Fold2",
+      "n_clips": 559,
+      "repeats_per_clip": 4,
+      "n_decisions": 2236,
+      "class_support": {
+        "ANG": 149,
+        "HAP": 143,
+        "SAD": 153,
+        "NEU": 114
+      },
+      "WA_pct": 77.01252236135957,
+      "UAR_pct": 75.44805648618217,
+      "Macro_F1_pct": 75.70393462542226,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          485,
+          76,
+          23,
+          12
+        ],
+        [
+          74,
+          461,
+          33,
+          4
+        ],
+        [
+          12,
+          49,
+          543,
+          8
+        ],
+        [
+          67,
+          79,
+          77,
+          233
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "rain",
+      "mode": "post_drop",
+      "signal": "noisy",
+      "test_session": "Fold3",
+      "n_clips": 564,
+      "repeats_per_clip": 4,
+      "n_decisions": 2256,
+      "class_support": {
+        "ANG": 134,
+        "HAP": 139,
+        "SAD": 166,
+        "NEU": 125
+      },
+      "WA_pct": 69.01595744680851,
+      "UAR_pct": 68.17930027853279,
+      "Macro_F1_pct": 66.92331003668282,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          467,
+          57,
+          8,
+          4
+        ],
+        [
+          89,
+          449,
+          6,
+          12
+        ],
+        [
+          31,
+          147,
+          473,
+          13
+        ],
+        [
+          127,
+          164,
+          41,
+          168
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "rain",
+      "mode": "post_drop",
+      "signal": "noisy",
+      "test_session": "Fold4",
+      "n_clips": 571,
+      "repeats_per_clip": 4,
+      "n_decisions": 2284,
+      "class_support": {
+        "ANG": 150,
+        "HAP": 155,
+        "SAD": 147,
+        "NEU": 119
+      },
+      "WA_pct": 72.4168126094571,
+      "UAR_pct": 70.40731937936465,
+      "Macro_F1_pct": 69.73422756388166,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          489,
+          101,
+          6,
+          4
+        ],
+        [
+          66,
+          497,
+          41,
+          16
+        ],
+        [
+          21,
+          54,
+          509,
+          4
+        ],
+        [
+          61,
+          166,
+          90,
+          159
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "rain",
+      "mode": "post_drop",
+      "signal": "noisy",
+      "test_session": "Fold5",
+      "n_clips": 470,
+      "repeats_per_clip": 4,
+      "n_decisions": 1880,
+      "class_support": {
+        "ANG": 115,
+        "HAP": 133,
+        "SAD": 138,
+        "NEU": 84
+      },
+      "WA_pct": 75.90425531914893,
+      "UAR_pct": 73.11277514438271,
+      "Macro_F1_pct": 73.79942380474537,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          359,
+          97,
+          2,
+          2
+        ],
+        [
+          25,
+          491,
+          6,
+          10
+        ],
+        [
+          44,
+          76,
+          426,
+          6
+        ],
+        [
+          43,
+          81,
+          61,
+          151
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "rain",
+      "mode": "prepos_zero_and_attention",
+      "signal": "clean",
+      "test_session": "Fold1",
+      "n_clips": 563,
+      "repeats_per_clip": 4,
+      "n_decisions": 2252,
+      "class_support": {
+        "ANG": 134,
+        "HAP": 148,
+        "SAD": 151,
+        "NEU": 130
+      },
+      "WA_pct": 74.77797513321492,
+      "UAR_pct": 74.67170719011679,
+      "Macro_F1_pct": 74.14186064242739,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          470,
+          34,
+          16,
+          16
+        ],
+        [
+          130,
+          336,
+          84,
+          42
+        ],
+        [
+          24,
+          10,
+          546,
+          24
+        ],
+        [
+          36,
+          10,
+          142,
+          332
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "rain",
+      "mode": "prepos_zero_and_attention",
+      "signal": "clean",
+      "test_session": "Fold2",
+      "n_clips": 559,
+      "repeats_per_clip": 4,
+      "n_decisions": 2236,
+      "class_support": {
+        "ANG": 149,
+        "HAP": 143,
+        "SAD": 153,
+        "NEU": 114
+      },
+      "WA_pct": 79.96422182468694,
+      "UAR_pct": 79.18531875380422,
+      "Macro_F1_pct": 79.37071183533449,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          520,
+          28,
+          28,
+          20
+        ],
+        [
+          82,
+          406,
+          62,
+          22
+        ],
+        [
+          12,
+          20,
+          546,
+          34
+        ],
+        [
+          38,
+          30,
+          72,
+          316
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "rain",
+      "mode": "prepos_zero_and_attention",
+      "signal": "clean",
+      "test_session": "Fold3",
+      "n_clips": 564,
+      "repeats_per_clip": 4,
+      "n_decisions": 2256,
+      "class_support": {
+        "ANG": 134,
+        "HAP": 139,
+        "SAD": 166,
+        "NEU": 125
+      },
+      "WA_pct": 77.12765957446808,
+      "UAR_pct": 76.51291781536109,
+      "Macro_F1_pct": 76.30546769069764,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          486,
+          30,
+          10,
+          10
+        ],
+        [
+          112,
+          390,
+          26,
+          28
+        ],
+        [
+          20,
+          52,
+          558,
+          34
+        ],
+        [
+          76,
+          60,
+          58,
+          306
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "rain",
+      "mode": "prepos_zero_and_attention",
+      "signal": "clean",
+      "test_session": "Fold4",
+      "n_clips": 571,
+      "repeats_per_clip": 4,
+      "n_decisions": 2284,
+      "class_support": {
+        "ANG": 150,
+        "HAP": 155,
+        "SAD": 147,
+        "NEU": 119
+      },
+      "WA_pct": 75.4816112084063,
+      "UAR_pct": 74.66136131872103,
+      "Macro_F1_pct": 74.61479862755411,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          496,
+          74,
+          18,
+          12
+        ],
+        [
+          86,
+          418,
+          76,
+          40
+        ],
+        [
+          8,
+          28,
+          540,
+          12
+        ],
+        [
+          22,
+          74,
+          110,
+          270
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "rain",
+      "mode": "prepos_zero_and_attention",
+      "signal": "clean",
+      "test_session": "Fold5",
+      "n_clips": 470,
+      "repeats_per_clip": 4,
+      "n_decisions": 1880,
+      "class_support": {
+        "ANG": 115,
+        "HAP": 133,
+        "SAD": 138,
+        "NEU": 84
+      },
+      "WA_pct": 80.31914893617021,
+      "UAR_pct": 79.28564618066906,
+      "Macro_F1_pct": 79.56625915961276,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          394,
+          58,
+          4,
+          4
+        ],
+        [
+          32,
+          440,
+          30,
+          30
+        ],
+        [
+          38,
+          34,
+          450,
+          30
+        ],
+        [
+          18,
+          32,
+          60,
+          226
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "rain",
+      "mode": "prepos_zero_and_attention",
+      "signal": "noisy",
+      "test_session": "Fold1",
+      "n_clips": 563,
+      "repeats_per_clip": 4,
+      "n_decisions": 2252,
+      "class_support": {
+        "ANG": 134,
+        "HAP": 148,
+        "SAD": 151,
+        "NEU": 130
+      },
+      "WA_pct": 74.77797513321492,
+      "UAR_pct": 74.67170719011679,
+      "Macro_F1_pct": 74.14186064242739,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          470,
+          34,
+          16,
+          16
+        ],
+        [
+          130,
+          336,
+          84,
+          42
+        ],
+        [
+          24,
+          10,
+          546,
+          24
+        ],
+        [
+          36,
+          10,
+          142,
+          332
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "rain",
+      "mode": "prepos_zero_and_attention",
+      "signal": "noisy",
+      "test_session": "Fold2",
+      "n_clips": 559,
+      "repeats_per_clip": 4,
+      "n_decisions": 2236,
+      "class_support": {
+        "ANG": 149,
+        "HAP": 143,
+        "SAD": 153,
+        "NEU": 114
+      },
+      "WA_pct": 79.96422182468694,
+      "UAR_pct": 79.18531875380422,
+      "Macro_F1_pct": 79.37071183533449,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          520,
+          28,
+          28,
+          20
+        ],
+        [
+          82,
+          406,
+          62,
+          22
+        ],
+        [
+          12,
+          20,
+          546,
+          34
+        ],
+        [
+          38,
+          30,
+          72,
+          316
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "rain",
+      "mode": "prepos_zero_and_attention",
+      "signal": "noisy",
+      "test_session": "Fold3",
+      "n_clips": 564,
+      "repeats_per_clip": 4,
+      "n_decisions": 2256,
+      "class_support": {
+        "ANG": 134,
+        "HAP": 139,
+        "SAD": 166,
+        "NEU": 125
+      },
+      "WA_pct": 77.12765957446808,
+      "UAR_pct": 76.51291781536109,
+      "Macro_F1_pct": 76.30546769069764,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          486,
+          30,
+          10,
+          10
+        ],
+        [
+          112,
+          390,
+          26,
+          28
+        ],
+        [
+          20,
+          52,
+          558,
+          34
+        ],
+        [
+          76,
+          60,
+          58,
+          306
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "rain",
+      "mode": "prepos_zero_and_attention",
+      "signal": "noisy",
+      "test_session": "Fold4",
+      "n_clips": 571,
+      "repeats_per_clip": 4,
+      "n_decisions": 2284,
+      "class_support": {
+        "ANG": 150,
+        "HAP": 155,
+        "SAD": 147,
+        "NEU": 119
+      },
+      "WA_pct": 75.4816112084063,
+      "UAR_pct": 74.66136131872103,
+      "Macro_F1_pct": 74.61479862755411,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          496,
+          74,
+          18,
+          12
+        ],
+        [
+          86,
+          418,
+          76,
+          40
+        ],
+        [
+          8,
+          28,
+          540,
+          12
+        ],
+        [
+          22,
+          74,
+          110,
+          270
+        ]
+      ]
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "rain",
+      "mode": "prepos_zero_and_attention",
+      "signal": "noisy",
+      "test_session": "Fold5",
+      "n_clips": 470,
+      "repeats_per_clip": 4,
+      "n_decisions": 1880,
+      "class_support": {
+        "ANG": 115,
+        "HAP": 133,
+        "SAD": 138,
+        "NEU": 84
+      },
+      "WA_pct": 80.31914893617021,
+      "UAR_pct": 79.28564618066906,
+      "Macro_F1_pct": 79.56625915961276,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          394,
+          58,
+          4,
+          4
+        ],
+        [
+          32,
+          440,
+          30,
+          30
+        ],
+        [
+          38,
+          34,
+          450,
+          30
+        ],
+        [
+          18,
+          32,
+          60,
+          226
+        ]
+      ]
+    }
+  ],
+  "fold_statistics": [
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "white",
+      "mode": "baseline_all",
+      "signal": "clean",
+      "n_folds": 5,
+      "WA_pct_fold_mean": 83.4603325108927,
+      "WA_pct_fold_std_pp": 2.998239302840977,
+      "UAR_pct_fold_mean": 83.15723423398885,
+      "UAR_pct_fold_std_pp": 2.962596521140032,
+      "Macro_F1_pct_fold_mean": 83.18237636595885,
+      "Macro_F1_pct_fold_std_pp": 2.9991130491287175
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "white",
+      "mode": "baseline_all",
+      "signal": "noisy",
+      "n_folds": 5,
+      "WA_pct_fold_mean": 71.52010247370649,
+      "WA_pct_fold_std_pp": 3.9098879204654877,
+      "UAR_pct_fold_mean": 69.42121907565452,
+      "UAR_pct_fold_std_pp": 3.7897873051812243,
+      "Macro_F1_pct_fold_mean": 69.4032849871582,
+      "Macro_F1_pct_fold_std_pp": 4.136032592095611
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "white",
+      "mode": "post_drop",
+      "signal": "clean",
+      "n_folds": 5,
+      "WA_pct_fold_mean": 79.14719665402309,
+      "WA_pct_fold_std_pp": 2.388645985201494,
+      "UAR_pct_fold_mean": 78.55366586182998,
+      "UAR_pct_fold_std_pp": 2.099566531169251,
+      "Macro_F1_pct_fold_mean": 78.53772525754998,
+      "Macro_F1_pct_fold_std_pp": 2.3354131751690015
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "white",
+      "mode": "post_drop",
+      "signal": "noisy",
+      "n_folds": 5,
+      "WA_pct_fold_mean": 73.71001832721304,
+      "WA_pct_fold_std_pp": 2.53301545400395,
+      "UAR_pct_fold_mean": 72.0022170004743,
+      "UAR_pct_fold_std_pp": 2.1056452874686897,
+      "Macro_F1_pct_fold_mean": 71.3699112217408,
+      "Macro_F1_pct_fold_std_pp": 2.8540385330855464
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "white",
+      "mode": "prepos_zero_and_attention",
+      "signal": "clean",
+      "n_folds": 5,
+      "WA_pct_fold_mean": 77.5341233353893,
+      "WA_pct_fold_std_pp": 2.531606110624008,
+      "UAR_pct_fold_mean": 76.86339025173444,
+      "UAR_pct_fold_std_pp": 2.293137193183734,
+      "Macro_F1_pct_fold_mean": 76.79981959112527,
+      "Macro_F1_pct_fold_std_pp": 2.5664236304190577
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "white",
+      "mode": "prepos_zero_and_attention",
+      "signal": "noisy",
+      "n_folds": 5,
+      "WA_pct_fold_mean": 77.5341233353893,
+      "WA_pct_fold_std_pp": 2.531606110624008,
+      "UAR_pct_fold_mean": 76.86339025173444,
+      "UAR_pct_fold_std_pp": 2.293137193183734,
+      "Macro_F1_pct_fold_mean": 76.79981959112527,
+      "Macro_F1_pct_fold_std_pp": 2.5664236304190577
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "rain",
+      "mode": "baseline_all",
+      "signal": "clean",
+      "n_folds": 5,
+      "WA_pct_fold_mean": 83.4603325108927,
+      "WA_pct_fold_std_pp": 2.998239302840977,
+      "UAR_pct_fold_mean": 83.15723423398885,
+      "UAR_pct_fold_std_pp": 2.962596521140032,
+      "Macro_F1_pct_fold_mean": 83.18237636595885,
+      "Macro_F1_pct_fold_std_pp": 2.9991130491287175
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "rain",
+      "mode": "baseline_all",
+      "signal": "noisy",
+      "n_folds": 5,
+      "WA_pct_fold_mean": 73.60728398245182,
+      "WA_pct_fold_std_pp": 3.4546078105036218,
+      "UAR_pct_fold_mean": 71.78589615628938,
+      "UAR_pct_fold_std_pp": 3.566987982728276,
+      "Macro_F1_pct_fold_mean": 72.05288341637548,
+      "Macro_F1_pct_fold_std_pp": 3.7759640659260554
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "rain",
+      "mode": "post_drop",
+      "signal": "clean",
+      "n_folds": 5,
+      "WA_pct_fold_mean": 79.14719665402309,
+      "WA_pct_fold_std_pp": 2.388645985201494,
+      "UAR_pct_fold_mean": 78.55366586182998,
+      "UAR_pct_fold_std_pp": 2.099566531169251,
+      "Macro_F1_pct_fold_mean": 78.53772525754998,
+      "Macro_F1_pct_fold_std_pp": 2.3354131751690015
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "rain",
+      "mode": "post_drop",
+      "signal": "noisy",
+      "n_folds": 5,
+      "WA_pct_fold_mean": 73.35481185641343,
+      "WA_pct_fold_std_pp": 3.179994770105269,
+      "UAR_pct_fold_mean": 71.80990128597959,
+      "UAR_pct_fold_std_pp": 2.742747051989301,
+      "Macro_F1_pct_fold_mean": 71.44449433537399,
+      "Macro_F1_pct_fold_std_pp": 3.43515905764089
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "rain",
+      "mode": "prepos_zero_and_attention",
+      "signal": "clean",
+      "n_folds": 5,
+      "WA_pct_fold_mean": 77.5341233353893,
+      "WA_pct_fold_std_pp": 2.531606110624008,
+      "UAR_pct_fold_mean": 76.86339025173444,
+      "UAR_pct_fold_std_pp": 2.293137193183734,
+      "Macro_F1_pct_fold_mean": 76.79981959112527,
+      "Macro_F1_pct_fold_std_pp": 2.5664236304190577
+    },
+    {
+      "dataset": "CREMA-D",
+      "protocol": "native_4class_grouped_5fold",
+      "head_corpus": "crema-d_in_domain",
+      "noise": "rain",
+      "mode": "prepos_zero_and_attention",
+      "signal": "noisy",
+      "n_folds": 5,
+      "WA_pct_fold_mean": 77.5341233353893,
+      "WA_pct_fold_std_pp": 2.531606110624008,
+      "UAR_pct_fold_mean": 76.86339025173444,
+      "UAR_pct_fold_std_pp": 2.293137193183734,
+      "Macro_F1_pct_fold_mean": 76.79981959112527,
+      "Macro_F1_pct_fold_std_pp": 2.5664236304190577
+    }
+  ]
+}

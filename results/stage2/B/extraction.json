@@ -1,0 +1,14 @@
+{
+  "verified_folds_this_run": [
+    "Session1",
+    "Session2",
+    "Session3",
+    "Session4",
+    "Session5"
+  ],
+  "elapsed_s_this_run": 1686.1272256999996,
+  "written_this_run": 5531,
+  "peak_cuda_reserved_MiB": 2328.0,
+  "weight_probe_count": 60,
+  "max_forbidden_attention_probability": 0.0
+}

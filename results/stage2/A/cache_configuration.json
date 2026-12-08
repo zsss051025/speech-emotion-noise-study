@@ -1,0 +1,21 @@
+{
+  "complete_cache_keys": 4899,
+  "precision": "torch.bfloat16",
+  "cache_dtype": "float16",
+  "batch_size": 1,
+  "torch_version": "2.9.1+cu126",
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "manifest_sha256": "5284a3dc27dd9d26e19b4b92fecb89e54a6b5488056df255f7602521fa3e9f7d",
+  "decoded_data_and_fold_sha256": "ffc2d56b0b95c1ac644fc73c2fafb9903d2cf262281fea3218b0be6e22982b67",
+  "source_sha256": {
+    "scripts/stage2_isolation.py": "30b9edf3fc6e080f7a742c43a5a8796dc1ecfabbd50a781ee92e051f3889d72b",
+    "scripts/iemocap_isolation.py": "fddd0060ca44f1c7502c3c875f318ab6de6cb4d9aff3f4f11073e04190ce4bda",
+    "scripts/phase3_inputs.py": "0c2bd552fdfa4a42a05e38d1f2900c489bc9eeb5be138a14cea9904251cf05d8",
+    "scripts/iemocap_inputs.py": "89f98d83eb2573902263b78aea0b95edf47bff68c297ed13524bd8d9901e5403",
+    "scripts/phase4_pre_vs_post.py": "29b87dc545969797c36929b27e3ff3903d746fd0783e8ed1e7332eac36f62e04",
+    "scripts/phase3_indomain.py": "1789ea353a84419609d8b80b57565108f93963eeb2d929675c1034e6db382ddc",
+    "scripts/stage2_crema_inputs.py": "8e17b79749d1fee14cc7a24629ffc7016d4158b25b299c61ded2b5005640d136",
+    "models/emotion2vec_base/0c9a3152734f9d7a7a05b4ee6bfb3c109d288664/emotion2vec_base.pt": "4f14ddf7ba394bcafdd4bff6ae0f24ab2e4134260d4dd42c58ea791a201b02dd",
+    "data/restoration-environment-noise/1-21189-A-10.wav": "5f15ab2d8f6ef9932909b1b75c8ac254cbea46c93b4b2f0f3542abdf09b9abc0"
+  }
+}

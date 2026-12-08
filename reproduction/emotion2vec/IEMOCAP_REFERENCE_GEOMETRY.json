@@ -1,0 +1,17 @@
+{
+  "common_left_samples": 20480,
+  "common_right_samples": 20160,
+  "models": [
+    {
+      "geometry": {
+        "hop": 320,
+        "receptive_field": 400,
+        "pos_left_frames": 45,
+        "pos_right_frames": 45,
+        "norm_mixes_time": false,
+        "first_hop": 5,
+        "first_receptive_field": 10
+      }
+    }
+  ]
+}

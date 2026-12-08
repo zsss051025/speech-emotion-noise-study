@@ -1,0 +1,8 @@
+# Python 3.13.7. Install torch and torchaudio separately using the CUDA command in README.md.
+numpy==2.5.3
+scipy==1.18.1
+requests==2.34.2
+funasr==1.4.16
+transformers==5.19.0
+Pillow==12.3.0
+matplotlib==3.11.2

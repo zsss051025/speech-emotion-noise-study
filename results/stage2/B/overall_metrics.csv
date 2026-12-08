@@ -1,0 +1,13 @@
+dataset,protocol,head_corpus,noise,mode,signal,test_session,n_clips,repeats_per_clip,n_decisions,WA_pct,UAR_pct,Macro_F1_pct,n_ANG,n_HAP,n_SAD,n_NEU
+IEMOCAP,native_4class_loso,iemocap_in_domain,white,baseline_all,clean,pooled,3851,4,15404,67.51493118670476,68.47562530381981,68.18728884980648,697,1118,878,1158
+IEMOCAP,native_4class_loso,iemocap_in_domain,white,baseline_all,noisy,pooled,3851,4,15404,66.89820825759543,67.60731249938716,67.58316441513664,697,1118,878,1158
+IEMOCAP,native_4class_loso,iemocap_in_domain,white,post_drop,clean,pooled,3851,4,15404,66.30745260971176,67.28641391651249,66.99219290984426,697,1118,878,1158
+IEMOCAP,native_4class_loso,iemocap_in_domain,white,post_drop,noisy,pooled,3851,4,15404,65.65177875876395,66.64493601804034,66.40654915648805,697,1118,878,1158
+IEMOCAP,native_4class_loso,iemocap_in_domain,white,prepos_zero_and_attention,clean,pooled,3851,4,15404,65.37263048558816,66.19848477186294,66.01477767655241,697,1118,878,1158
+IEMOCAP,native_4class_loso,iemocap_in_domain,white,prepos_zero_and_attention,noisy,pooled,3851,4,15404,64.59361204881849,65.39699766824772,65.13122903096976,697,1118,878,1158
+IEMOCAP,native_4class_loso,iemocap_in_domain,rain,baseline_all,clean,pooled,3851,4,15404,67.51493118670476,68.47562530381981,68.18728884980648,697,1118,878,1158
+IEMOCAP,native_4class_loso,iemocap_in_domain,rain,baseline_all,noisy,pooled,3851,4,15404,66.90470007790185,67.62137636283094,67.6043809757834,697,1118,878,1158
+IEMOCAP,native_4class_loso,iemocap_in_domain,rain,post_drop,clean,pooled,3851,4,15404,66.30745260971176,67.28641391651249,66.99219290984426,697,1118,878,1158
+IEMOCAP,native_4class_loso,iemocap_in_domain,rain,post_drop,noisy,pooled,3851,4,15404,65.75564788366658,66.71993028655194,66.54230262357713,697,1118,878,1158
+IEMOCAP,native_4class_loso,iemocap_in_domain,rain,prepos_zero_and_attention,clean,pooled,3851,4,15404,65.37263048558816,66.19848477186294,66.01477767655241,697,1118,878,1158
+IEMOCAP,native_4class_loso,iemocap_in_domain,rain,prepos_zero_and_attention,noisy,pooled,3851,4,15404,64.48325110360945,65.23594013441247,65.05568729311565,697,1118,878,1158

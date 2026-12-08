@@ -1,0 +1,109 @@
+{
+  "decoded_data_and_fold_sha256": "ffc2d56b0b95c1ac644fc73c2fafb9903d2cf262281fea3218b0be6e22982b67",
+  "folds": [
+    {
+      "fold_id": "Fold1",
+      "train_clips": 3873,
+      "test_clips": 563,
+      "train_speakers": 72,
+      "test_speakers": 19,
+      "test_class_counts": {
+        "ANG": 134,
+        "HAP": 148,
+        "NEU": 130,
+        "SAD": 151
+      }
+    },
+    {
+      "fold_id": "Fold2",
+      "train_clips": 3927,
+      "test_clips": 559,
+      "train_speakers": 73,
+      "test_speakers": 18,
+      "test_class_counts": {
+        "ANG": 149,
+        "HAP": 143,
+        "NEU": 114,
+        "SAD": 153
+      }
+    },
+    {
+      "fold_id": "Fold3",
+      "train_clips": 3933,
+      "test_clips": 564,
+      "train_speakers": 73,
+      "test_speakers": 18,
+      "test_class_counts": {
+        "ANG": 134,
+        "HAP": 139,
+        "NEU": 125,
+        "SAD": 166
+      }
+    },
+    {
+      "fold_id": "Fold4",
+      "train_clips": 3927,
+      "test_clips": 571,
+      "train_speakers": 73,
+      "test_speakers": 18,
+      "test_class_counts": {
+        "ANG": 150,
+        "HAP": 155,
+        "NEU": 119,
+        "SAD": 147
+      }
+    },
+    {
+      "fold_id": "Fold5",
+      "train_clips": 3936,
+      "test_clips": 470,
+      "train_speakers": 73,
+      "test_speakers": 18,
+      "test_class_counts": {
+        "ANG": 115,
+        "HAP": 133,
+        "NEU": 84,
+        "SAD": 138
+      }
+    }
+  ],
+  "official_source_audit_sha256": "c7402aee62005d069b7fddb53e99ee45cfef0b5bedae6d03c467d9638466e348",
+  "official_source_revision": "1658cd342dff90010aa843eaeebd53610a08b1dc",
+  "experiment": "A",
+  "all_clips": 4899,
+  "all_speakers": 91,
+  "all_class_counts": {
+    "ANG": 1271,
+    "HAP": 1271,
+    "NEU": 1087,
+    "SAD": 1270
+  },
+  "eligible_clips": 2727,
+  "eligible_speakers": 91,
+  "eligible_class_counts": {
+    "ANG": 682,
+    "HAP": 718,
+    "NEU": 572,
+    "SAD": 755
+  },
+  "families": [
+    "white",
+    "rain"
+  ],
+  "noise_draws": [
+    366,
+    377
+  ],
+  "positions": [
+    "front",
+    "back"
+  ],
+  "snr_db": 0,
+  "inference_batch_size": 1,
+  "inference_uses_no_grad": true,
+  "inference_autocast_candidates": [
+    "bfloat16",
+    "float16"
+  ],
+  "head_seed": 42
+}

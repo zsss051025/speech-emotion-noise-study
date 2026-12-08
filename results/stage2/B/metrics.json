@@ -1,0 +1,4234 @@
+{
+  "complete": true,
+  "dataset": "IEMOCAP",
+  "training_candidates": 5531,
+  "matched_test_recordings": 3851,
+  "training": {
+    "head": "768→256 ReLU→masked time mean→4",
+    "mode": "clean whole-utterance frames in the four non-held-out folds",
+    "optimizer": "RMSprop(momentum=0.9)",
+    "lr": 0.0001,
+    "batch_size": 64,
+    "epochs": 10,
+    "seed": 42,
+    "selection": "fixed final epoch",
+    "folds": [
+      {
+        "input_fingerprint": "2286830423cc71cdbfc9965adaa09124efca25e78c39c80a196ec741e4173bde",
+        "held_out_fold": "Session1",
+        "seed": 42,
+        "class_names": [
+          "ANG",
+          "HAP",
+          "NEU",
+          "SAD"
+        ],
+        "training_size": 4446,
+        "test_size": 734,
+        "train_labels": {
+          "NEU": 1324,
+          "ANG": 874,
+          "SAD": 890,
+          "HAP": 1358
+        },
+        "updates": 700,
+        "epoch_cross_entropy": [
+          1.1256222675579173,
+          0.8838072385114428,
+          0.813666888952148,
+          0.7721461795012371,
+          0.754129029693123,
+          0.7285045876033233,
+          0.7101792143745783,
+          0.6970748043360605,
+          0.681157670254864,
+          0.6758114518317027
+        ],
+        "checkpoint": "fold_1_head.pt",
+        "checkpoint_sha256": "d9ce5cb141fc1a7a67081bc92c8b1a5215a80759ea8f535e1ec389be0590c228",
+        "n_train_speakers": 8,
+        "n_test_speakers": 2
+      },
+      {
+        "input_fingerprint": "2286830423cc71cdbfc9965adaa09124efca25e78c39c80a196ec741e4173bde",
+        "held_out_fold": "Session2",
+        "seed": 42,
+        "class_names": [
+          "ANG",
+          "HAP",
+          "NEU",
+          "SAD"
+        ],
+        "training_size": 4508,
+        "test_size": 745,
+        "train_labels": {
+          "NEU": 1346,
+          "ANG": 966,
+          "SAD": 887,
+          "HAP": 1309
+        },
+        "updates": 710,
+        "epoch_cross_entropy": [
+          1.0622580256627108,
+          0.8701490319293478,
+          0.8240112737945042,
+          0.7907980755566493,
+          0.770108619832104,
+          0.7499658268113631,
+          0.7263987828062611,
+          0.7140855493012422,
+          0.7031925881765749,
+          0.7001217670322205
+        ],
+        "checkpoint": "fold_2_head.pt",
+        "checkpoint_sha256": "b91dbd2c8bb5b363eeeff098b44be3d83bc66e4d38620a65aba3eb501c3ddf65",
+        "n_train_speakers": 8,
+        "n_test_speakers": 2
+      },
+      {
+        "input_fingerprint": "2286830423cc71cdbfc9965adaa09124efca25e78c39c80a196ec741e4173bde",
+        "held_out_fold": "Session3",
+        "seed": 42,
+        "class_names": [
+          "ANG",
+          "HAP",
+          "NEU",
+          "SAD"
+        ],
+        "training_size": 4380,
+        "test_size": 858,
+        "train_labels": {
+          "NEU": 1388,
+          "ANG": 863,
+          "SAD": 779,
+          "HAP": 1350
+        },
+        "updates": 690,
+        "epoch_cross_entropy": [
+          1.076414231949201,
+          0.8571081152789669,
+          0.7982603586972032,
+          0.757985795251855,
+          0.7338737313605879,
+          0.7092290172838185,
+          0.693873853988299,
+          0.6834626498287671,
+          0.6662792745790526,
+          0.6549338702197488
+        ],
+        "checkpoint": "fold_3_head.pt",
+        "checkpoint_sha256": "5f31df37709215d1336c007650cab5aa9f1bb88ff08d62f64497113662308f9e",
+        "n_train_speakers": 8,
+        "n_test_speakers": 2
+      },
+      {
+        "input_fingerprint": "2286830423cc71cdbfc9965adaa09124efca25e78c39c80a196ec741e4173bde",
+        "held_out_fold": "Session4",
+        "seed": 42,
+        "class_names": [
+          "ANG",
+          "HAP",
+          "NEU",
+          "SAD"
+        ],
+        "training_size": 4500,
+        "test_size": 664,
+        "train_labels": {
+          "NEU": 1450,
+          "ANG": 776,
+          "SAD": 941,
+          "HAP": 1333
+        },
+        "updates": 710,
+        "epoch_cross_entropy": [
+          1.1357001953125,
+          0.9059743381076389,
+          0.8208803168402777,
+          0.7833433159722222,
+          0.75450634765625,
+          0.7388893771701389,
+          0.71807568359375,
+          0.7097544487847223,
+          0.688521484375,
+          0.6784300130208333
+        ],
+        "checkpoint": "fold_4_head.pt",
+        "checkpoint_sha256": "54359b329c0c717f52c38ad475a385c648d22ee93b4f9c554572c9a3bf34588c",
+        "n_train_speakers": 8,
+        "n_test_speakers": 2
+      },
+      {
+        "input_fingerprint": "2286830423cc71cdbfc9965adaa09124efca25e78c39c80a196ec741e4173bde",
+        "held_out_fold": "Session5",
+        "seed": 42,
+        "class_names": [
+          "ANG",
+          "HAP",
+          "NEU",
+          "SAD"
+        ],
+        "training_size": 4290,
+        "test_size": 850,
+        "train_labels": {
+          "NEU": 1324,
+          "ANG": 933,
+          "SAD": 839,
+          "HAP": 1194
+        },
+        "updates": 680,
+        "epoch_cross_entropy": [
+          1.0871108546401516,
+          0.8779180780157343,
+          0.8190027908289627,
+          0.78482264805507,
+          0.7652966906140735,
+          0.7443350838614511,
+          0.732471272217366,
+          0.7120891153117715,
+          0.7054321573608683,
+          0.6912910087958916
+        ],
+        "checkpoint": "fold_5_head.pt",
+        "checkpoint_sha256": "a25f2af135ec7d80d07d87cc661c0aab5712a545a0b0765f17192e3ac33d30a1",
+        "n_train_speakers": 8,
+        "n_test_speakers": 2
+      }
+    ],
+    "encoder_updates": 0
+  },
+  "method": {
+    "WA": "Accuracy calculated from the pooled confusion matrix.",
+    "UAR": "Unweighted mean class recall.",
+    "Macro_F1": "Unweighted mean per-class F1 from the pooled confusion matrix.",
+    "fold_std": "Sample standard deviation (ddof=1) across the five fold metrics.",
+    "confusion_matrix": "Rows are true classes; columns are predicted classes.",
+    "repeated_conditions": "Two noise draws × two positions per clip and signal. Clean rows follow the same matched four-decision convention.",
+    "logits_axes": [
+      "mode",
+      "signal",
+      "draw",
+      "position",
+      "clip",
+      "class"
+    ],
+    "class_order_scores": [
+      "ANG",
+      "HAP",
+      "NEU",
+      "SAD"
+    ],
+    "class_order_matrices": [
+      "ANG",
+      "HAP",
+      "SAD",
+      "NEU"
+    ]
+  },
+  "verification": {
+    "speaker_overlap": false,
+    "pooled_confusion_equals_sum_of_folds": true,
+    "input_fingerprint": "2286830423cc71cdbfc9965adaa09124efca25e78c39c80a196ec741e4173bde"
+  },
+  "overall": [
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "white",
+      "mode": "baseline_all",
+      "signal": "clean",
+      "test_session": "pooled",
+      "n_clips": 3851,
+      "repeats_per_clip": 4,
+      "n_decisions": 15404,
+      "class_support": {
+        "ANG": 697,
+        "HAP": 1118,
+        "SAD": 878,
+        "NEU": 1158
+      },
+      "WA_pct": 67.51493118670476,
+      "UAR_pct": 68.47562530381981,
+      "Macro_F1_pct": 68.18728884980648,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          2076,
+          268,
+          64,
+          380
+        ],
+        [
+          440,
+          2552,
+          524,
+          956
+        ],
+        [
+          72,
+          256,
+          2580,
+          604
+        ],
+        [
+          232,
+          540,
+          668,
+          3192
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "white",
+      "mode": "baseline_all",
+      "signal": "noisy",
+      "test_session": "pooled",
+      "n_clips": 3851,
+      "repeats_per_clip": 4,
+      "n_decisions": 15404,
+      "class_support": {
+        "ANG": 697,
+        "HAP": 1118,
+        "SAD": 878,
+        "NEU": 1158
+      },
+      "WA_pct": 66.89820825759543,
+      "UAR_pct": 67.60731249938716,
+      "Macro_F1_pct": 67.58316441513664,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          2084,
+          258,
+          60,
+          386
+        ],
+        [
+          459,
+          2595,
+          436,
+          982
+        ],
+        [
+          76,
+          274,
+          2352,
+          810
+        ],
+        [
+          255,
+          574,
+          529,
+          3274
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "white",
+      "mode": "post_drop",
+      "signal": "clean",
+      "test_session": "pooled",
+      "n_clips": 3851,
+      "repeats_per_clip": 4,
+      "n_decisions": 15404,
+      "class_support": {
+        "ANG": 697,
+        "HAP": 1118,
+        "SAD": 878,
+        "NEU": 1158
+      },
+      "WA_pct": 66.30745260971176,
+      "UAR_pct": 67.28641391651249,
+      "Macro_F1_pct": 66.99219290984426,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          2060,
+          284,
+          74,
+          370
+        ],
+        [
+          480,
+          2512,
+          502,
+          978
+        ],
+        [
+          78,
+          264,
+          2510,
+          660
+        ],
+        [
+          260,
+          608,
+          632,
+          3132
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "white",
+      "mode": "post_drop",
+      "signal": "noisy",
+      "test_session": "pooled",
+      "n_clips": 3851,
+      "repeats_per_clip": 4,
+      "n_decisions": 15404,
+      "class_support": {
+        "ANG": 697,
+        "HAP": 1118,
+        "SAD": 878,
+        "NEU": 1158
+      },
+      "WA_pct": 65.65177875876395,
+      "UAR_pct": 66.64493601804034,
+      "Macro_F1_pct": 66.40654915648805,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          2094,
+          248,
+          61,
+          385
+        ],
+        [
+          505,
+          2463,
+          452,
+          1052
+        ],
+        [
+          85,
+          257,
+          2389,
+          781
+        ],
+        [
+          279,
+          621,
+          565,
+          3167
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "white",
+      "mode": "prepos_zero_and_attention",
+      "signal": "clean",
+      "test_session": "pooled",
+      "n_clips": 3851,
+      "repeats_per_clip": 4,
+      "n_decisions": 15404,
+      "class_support": {
+        "ANG": 697,
+        "HAP": 1118,
+        "SAD": 878,
+        "NEU": 1158
+      },
+      "WA_pct": 65.37263048558816,
+      "UAR_pct": 66.19848477186294,
+      "Macro_F1_pct": 66.01477767655241,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          2082,
+          276,
+          52,
+          378
+        ],
+        [
+          524,
+          2368,
+          410,
+          1170
+        ],
+        [
+          88,
+          252,
+          2300,
+          872
+        ],
+        [
+          274,
+          490,
+          548,
+          3320
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "white",
+      "mode": "prepos_zero_and_attention",
+      "signal": "noisy",
+      "test_session": "pooled",
+      "n_clips": 3851,
+      "repeats_per_clip": 4,
+      "n_decisions": 15404,
+      "class_support": {
+        "ANG": 697,
+        "HAP": 1118,
+        "SAD": 878,
+        "NEU": 1158
+      },
+      "WA_pct": 64.59361204881849,
+      "UAR_pct": 65.39699766824772,
+      "Macro_F1_pct": 65.13122903096976,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          2093,
+          252,
+          43,
+          400
+        ],
+        [
+          577,
+          2304,
+          402,
+          1189
+        ],
+        [
+          100,
+          251,
+          2195,
+          966
+        ],
+        [
+          326,
+          476,
+          472,
+          3358
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "rain",
+      "mode": "baseline_all",
+      "signal": "clean",
+      "test_session": "pooled",
+      "n_clips": 3851,
+      "repeats_per_clip": 4,
+      "n_decisions": 15404,
+      "class_support": {
+        "ANG": 697,
+        "HAP": 1118,
+        "SAD": 878,
+        "NEU": 1158
+      },
+      "WA_pct": 67.51493118670476,
+      "UAR_pct": 68.47562530381981,
+      "Macro_F1_pct": 68.18728884980648,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          2076,
+          268,
+          64,
+          380
+        ],
+        [
+          440,
+          2552,
+          524,
+          956
+        ],
+        [
+          72,
+          256,
+          2580,
+          604
+        ],
+        [
+          232,
+          540,
+          668,
+          3192
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "rain",
+      "mode": "baseline_all",
+      "signal": "noisy",
+      "test_session": "pooled",
+      "n_clips": 3851,
+      "repeats_per_clip": 4,
+      "n_decisions": 15404,
+      "class_support": {
+        "ANG": 697,
+        "HAP": 1118,
+        "SAD": 878,
+        "NEU": 1158
+      },
+      "WA_pct": 66.90470007790185,
+      "UAR_pct": 67.62137636283094,
+      "Macro_F1_pct": 67.6043809757834,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          2073,
+          254,
+          61,
+          400
+        ],
+        [
+          456,
+          2558,
+          455,
+          1003
+        ],
+        [
+          72,
+          258,
+          2384,
+          798
+        ],
+        [
+          234,
+          565,
+          542,
+          3291
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "rain",
+      "mode": "post_drop",
+      "signal": "clean",
+      "test_session": "pooled",
+      "n_clips": 3851,
+      "repeats_per_clip": 4,
+      "n_decisions": 15404,
+      "class_support": {
+        "ANG": 697,
+        "HAP": 1118,
+        "SAD": 878,
+        "NEU": 1158
+      },
+      "WA_pct": 66.30745260971176,
+      "UAR_pct": 67.28641391651249,
+      "Macro_F1_pct": 66.99219290984426,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          2060,
+          284,
+          74,
+          370
+        ],
+        [
+          480,
+          2512,
+          502,
+          978
+        ],
+        [
+          78,
+          264,
+          2510,
+          660
+        ],
+        [
+          260,
+          608,
+          632,
+          3132
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "rain",
+      "mode": "post_drop",
+      "signal": "noisy",
+      "test_session": "pooled",
+      "n_clips": 3851,
+      "repeats_per_clip": 4,
+      "n_decisions": 15404,
+      "class_support": {
+        "ANG": 697,
+        "HAP": 1118,
+        "SAD": 878,
+        "NEU": 1158
+      },
+      "WA_pct": 65.75564788366658,
+      "UAR_pct": 66.71993028655194,
+      "Macro_F1_pct": 66.54230262357713,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          2075,
+          262,
+          63,
+          388
+        ],
+        [
+          484,
+          2488,
+          454,
+          1046
+        ],
+        [
+          75,
+          256,
+          2419,
+          762
+        ],
+        [
+          275,
+          637,
+          573,
+          3147
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "rain",
+      "mode": "prepos_zero_and_attention",
+      "signal": "clean",
+      "test_session": "pooled",
+      "n_clips": 3851,
+      "repeats_per_clip": 4,
+      "n_decisions": 15404,
+      "class_support": {
+        "ANG": 697,
+        "HAP": 1118,
+        "SAD": 878,
+        "NEU": 1158
+      },
+      "WA_pct": 65.37263048558816,
+      "UAR_pct": 66.19848477186294,
+      "Macro_F1_pct": 66.01477767655241,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          2082,
+          276,
+          52,
+          378
+        ],
+        [
+          524,
+          2368,
+          410,
+          1170
+        ],
+        [
+          88,
+          252,
+          2300,
+          872
+        ],
+        [
+          274,
+          490,
+          548,
+          3320
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "rain",
+      "mode": "prepos_zero_and_attention",
+      "signal": "noisy",
+      "test_session": "pooled",
+      "n_clips": 3851,
+      "repeats_per_clip": 4,
+      "n_decisions": 15404,
+      "class_support": {
+        "ANG": 697,
+        "HAP": 1118,
+        "SAD": 878,
+        "NEU": 1158
+      },
+      "WA_pct": 64.48325110360945,
+      "UAR_pct": 65.23594013441247,
+      "Macro_F1_pct": 65.05568729311565,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          2061,
+          270,
+          44,
+          413
+        ],
+        [
+          558,
+          2296,
+          401,
+          1217
+        ],
+        [
+          94,
+          244,
+          2222,
+          952
+        ],
+        [
+          304,
+          473,
+          501,
+          3354
+        ]
+      ]
+    }
+  ],
+  "folds": [
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "white",
+      "mode": "baseline_all",
+      "signal": "clean",
+      "test_session": "Session1",
+      "n_clips": 734,
+      "repeats_per_clip": 4,
+      "n_decisions": 2936,
+      "class_support": {
+        "ANG": 140,
+        "HAP": 189,
+        "SAD": 156,
+        "NEU": 249
+      },
+      "WA_pct": 69.20980926430518,
+      "UAR_pct": 69.3990369291574,
+      "Macro_F1_pct": 70.30238081314934,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          376,
+          60,
+          8,
+          116
+        ],
+        [
+          20,
+          500,
+          68,
+          168
+        ],
+        [
+          0,
+          24,
+          472,
+          128
+        ],
+        [
+          16,
+          68,
+          228,
+          684
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "white",
+      "mode": "baseline_all",
+      "signal": "clean",
+      "test_session": "Session2",
+      "n_clips": 745,
+      "repeats_per_clip": 4,
+      "n_decisions": 2980,
+      "class_support": {
+        "ANG": 98,
+        "HAP": 233,
+        "SAD": 150,
+        "NEU": 264
+      },
+      "WA_pct": 70.60402684563758,
+      "UAR_pct": 71.73834805088637,
+      "Macro_F1_pct": 71.03516989282454,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          312,
+          48,
+          0,
+          32
+        ],
+        [
+          96,
+          636,
+          32,
+          168
+        ],
+        [
+          8,
+          64,
+          412,
+          116
+        ],
+        [
+          52,
+          164,
+          96,
+          744
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "white",
+      "mode": "baseline_all",
+      "signal": "clean",
+      "test_session": "Session3",
+      "n_clips": 858,
+      "repeats_per_clip": 4,
+      "n_decisions": 3432,
+      "class_support": {
+        "ANG": 165,
+        "HAP": 216,
+        "SAD": 253,
+        "NEU": 224
+      },
+      "WA_pct": 65.5011655011655,
+      "UAR_pct": 64.61624526841918,
+      "Macro_F1_pct": 65.10908830093938,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          416,
+          100,
+          32,
+          112
+        ],
+        [
+          36,
+          440,
+          232,
+          156
+        ],
+        [
+          12,
+          60,
+          848,
+          92
+        ],
+        [
+          52,
+          100,
+          200,
+          544
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "white",
+      "mode": "baseline_all",
+      "signal": "clean",
+      "test_session": "Session4",
+      "n_clips": 664,
+      "repeats_per_clip": 4,
+      "n_decisions": 2656,
+      "class_support": {
+        "ANG": 186,
+        "HAP": 186,
+        "SAD": 128,
+        "NEU": 164
+      },
+      "WA_pct": 66.71686746987952,
+      "UAR_pct": 66.8093733608707,
+      "Macro_F1_pct": 66.22911722167866,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          668,
+          16,
+          8,
+          52
+        ],
+        [
+          172,
+          348,
+          56,
+          168
+        ],
+        [
+          28,
+          20,
+          360,
+          104
+        ],
+        [
+          84,
+          128,
+          48,
+          396
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "white",
+      "mode": "baseline_all",
+      "signal": "clean",
+      "test_session": "Session5",
+      "n_clips": 850,
+      "repeats_per_clip": 4,
+      "n_decisions": 3400,
+      "class_support": {
+        "ANG": 108,
+        "HAP": 294,
+        "SAD": 191,
+        "NEU": 257
+      },
+      "WA_pct": 66.0,
+      "UAR_pct": 66.95042962191815,
+      "Macro_F1_pct": 65.9671471538468,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          304,
+          44,
+          16,
+          68
+        ],
+        [
+          116,
+          628,
+          136,
+          296
+        ],
+        [
+          24,
+          88,
+          488,
+          164
+        ],
+        [
+          28,
+          80,
+          96,
+          824
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "white",
+      "mode": "baseline_all",
+      "signal": "noisy",
+      "test_session": "Session1",
+      "n_clips": 734,
+      "repeats_per_clip": 4,
+      "n_decisions": 2936,
+      "class_support": {
+        "ANG": 140,
+        "HAP": 189,
+        "SAD": 156,
+        "NEU": 249
+      },
+      "WA_pct": 67.37057220708446,
+      "UAR_pct": 67.55583536833537,
+      "Macro_F1_pct": 68.5359562778632,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          376,
+          57,
+          7,
+          120
+        ],
+        [
+          24,
+          497,
+          59,
+          176
+        ],
+        [
+          2,
+          27,
+          441,
+          154
+        ],
+        [
+          28,
+          104,
+          200,
+          664
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "white",
+      "mode": "baseline_all",
+      "signal": "noisy",
+      "test_session": "Session2",
+      "n_clips": 745,
+      "repeats_per_clip": 4,
+      "n_decisions": 2980,
+      "class_support": {
+        "ANG": 98,
+        "HAP": 233,
+        "SAD": 150,
+        "NEU": 264
+      },
+      "WA_pct": 69.16107382550335,
+      "UAR_pct": 69.69815114887157,
+      "Macro_F1_pct": 69.44581397035499,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          302,
+          58,
+          0,
+          32
+        ],
+        [
+          98,
+          633,
+          29,
+          172
+        ],
+        [
+          11,
+          70,
+          378,
+          141
+        ],
+        [
+          44,
+          179,
+          85,
+          748
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "white",
+      "mode": "baseline_all",
+      "signal": "noisy",
+      "test_session": "Session3",
+      "n_clips": 858,
+      "repeats_per_clip": 4,
+      "n_decisions": 3432,
+      "class_support": {
+        "ANG": 165,
+        "HAP": 216,
+        "SAD": 253,
+        "NEU": 224
+      },
+      "WA_pct": 65.7051282051282,
+      "UAR_pct": 65.32824034862078,
+      "Macro_F1_pct": 65.7818487515011,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          434,
+          88,
+          29,
+          109
+        ],
+        [
+          49,
+          466,
+          193,
+          156
+        ],
+        [
+          20,
+          61,
+          751,
+          180
+        ],
+        [
+          59,
+          89,
+          144,
+          604
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "white",
+      "mode": "baseline_all",
+      "signal": "noisy",
+      "test_session": "Session4",
+      "n_clips": 664,
+      "repeats_per_clip": 4,
+      "n_decisions": 2656,
+      "class_support": {
+        "ANG": 186,
+        "HAP": 186,
+        "SAD": 128,
+        "NEU": 164
+      },
+      "WA_pct": 65.21084337349397,
+      "UAR_pct": 65.05468545108837,
+      "Macro_F1_pct": 64.51313303914029,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          671,
+          15,
+          6,
+          52
+        ],
+        [
+          194,
+          320,
+          52,
+          178
+        ],
+        [
+          26,
+          21,
+          328,
+          137
+        ],
+        [
+          87,
+          117,
+          39,
+          413
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "white",
+      "mode": "baseline_all",
+      "signal": "noisy",
+      "test_session": "Session5",
+      "n_clips": 850,
+      "repeats_per_clip": 4,
+      "n_decisions": 3400,
+      "class_support": {
+        "ANG": 108,
+        "HAP": 294,
+        "SAD": 191,
+        "NEU": 257
+      },
+      "WA_pct": 67.02941176470588,
+      "UAR_pct": 67.25913712835529,
+      "Macro_F1_pct": 66.94582592589651,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          301,
+          40,
+          18,
+          73
+        ],
+        [
+          94,
+          679,
+          103,
+          300
+        ],
+        [
+          17,
+          95,
+          454,
+          198
+        ],
+        [
+          37,
+          85,
+          61,
+          845
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "white",
+      "mode": "post_drop",
+      "signal": "clean",
+      "test_session": "Session1",
+      "n_clips": 734,
+      "repeats_per_clip": 4,
+      "n_decisions": 2936,
+      "class_support": {
+        "ANG": 140,
+        "HAP": 189,
+        "SAD": 156,
+        "NEU": 249
+      },
+      "WA_pct": 67.09809264305177,
+      "UAR_pct": 67.51166448455605,
+      "Macro_F1_pct": 68.32452227081038,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          376,
+          58,
+          8,
+          118
+        ],
+        [
+          24,
+          496,
+          62,
+          174
+        ],
+        [
+          6,
+          22,
+          452,
+          144
+        ],
+        [
+          24,
+          106,
+          220,
+          646
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "white",
+      "mode": "post_drop",
+      "signal": "clean",
+      "test_session": "Session2",
+      "n_clips": 745,
+      "repeats_per_clip": 4,
+      "n_decisions": 2980,
+      "class_support": {
+        "ANG": 98,
+        "HAP": 233,
+        "SAD": 150,
+        "NEU": 264
+      },
+      "WA_pct": 69.32885906040268,
+      "UAR_pct": 70.1018717768028,
+      "Macro_F1_pct": 69.62839586420881,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          298,
+          60,
+          4,
+          30
+        ],
+        [
+          100,
+          626,
+          28,
+          178
+        ],
+        [
+          10,
+          76,
+          404,
+          110
+        ],
+        [
+          54,
+          176,
+          88,
+          738
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "white",
+      "mode": "post_drop",
+      "signal": "clean",
+      "test_session": "Session3",
+      "n_clips": 858,
+      "repeats_per_clip": 4,
+      "n_decisions": 3432,
+      "class_support": {
+        "ANG": 165,
+        "HAP": 216,
+        "SAD": 253,
+        "NEU": 224
+      },
+      "WA_pct": 65.15151515151516,
+      "UAR_pct": 64.47694465357509,
+      "Macro_F1_pct": 64.9420303568848,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          426,
+          102,
+          34,
+          98
+        ],
+        [
+          46,
+          446,
+          224,
+          148
+        ],
+        [
+          12,
+          62,
+          820,
+          118
+        ],
+        [
+          52,
+          116,
+          184,
+          544
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "white",
+      "mode": "post_drop",
+      "signal": "clean",
+      "test_session": "Session4",
+      "n_clips": 664,
+      "repeats_per_clip": 4,
+      "n_decisions": 2656,
+      "class_support": {
+        "ANG": 186,
+        "HAP": 186,
+        "SAD": 128,
+        "NEU": 164
+      },
+      "WA_pct": 65.36144578313252,
+      "UAR_pct": 65.41698424796746,
+      "Macro_F1_pct": 64.72030475582513,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          662,
+          20,
+          10,
+          52
+        ],
+        [
+          184,
+          330,
+          64,
+          166
+        ],
+        [
+          24,
+          22,
+          348,
+          118
+        ],
+        [
+          94,
+          116,
+          50,
+          396
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "white",
+      "mode": "post_drop",
+      "signal": "clean",
+      "test_session": "Session5",
+      "n_clips": 850,
+      "repeats_per_clip": 4,
+      "n_decisions": 3400,
+      "class_support": {
+        "ANG": 108,
+        "HAP": 294,
+        "SAD": 191,
+        "NEU": 257
+      },
+      "WA_pct": 64.88235294117646,
+      "UAR_pct": 65.8510382675331,
+      "Macro_F1_pct": 64.80509548394794,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          298,
+          44,
+          18,
+          72
+        ],
+        [
+          126,
+          614,
+          124,
+          312
+        ],
+        [
+          26,
+          82,
+          486,
+          170
+        ],
+        [
+          36,
+          94,
+          90,
+          808
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "white",
+      "mode": "post_drop",
+      "signal": "noisy",
+      "test_session": "Session1",
+      "n_clips": 734,
+      "repeats_per_clip": 4,
+      "n_decisions": 2936,
+      "class_support": {
+        "ANG": 140,
+        "HAP": 189,
+        "SAD": 156,
+        "NEU": 249
+      },
+      "WA_pct": 66.31471389645776,
+      "UAR_pct": 66.80490889075227,
+      "Macro_F1_pct": 67.78374857767024,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          383,
+          50,
+          5,
+          122
+        ],
+        [
+          17,
+          487,
+          58,
+          194
+        ],
+        [
+          4,
+          26,
+          439,
+          155
+        ],
+        [
+          32,
+          123,
+          203,
+          638
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "white",
+      "mode": "post_drop",
+      "signal": "noisy",
+      "test_session": "Session2",
+      "n_clips": 745,
+      "repeats_per_clip": 4,
+      "n_decisions": 2980,
+      "class_support": {
+        "ANG": 98,
+        "HAP": 233,
+        "SAD": 150,
+        "NEU": 264
+      },
+      "WA_pct": 68.6241610738255,
+      "UAR_pct": 69.38038114680128,
+      "Macro_F1_pct": 68.94595191326572,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          300,
+          54,
+          2,
+          36
+        ],
+        [
+          107,
+          615,
+          28,
+          182
+        ],
+        [
+          11,
+          71,
+          389,
+          129
+        ],
+        [
+          48,
+          179,
+          88,
+          741
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "white",
+      "mode": "post_drop",
+      "signal": "noisy",
+      "test_session": "Session3",
+      "n_clips": 858,
+      "repeats_per_clip": 4,
+      "n_decisions": 3432,
+      "class_support": {
+        "ANG": 165,
+        "HAP": 216,
+        "SAD": 253,
+        "NEU": 224
+      },
+      "WA_pct": 64.83100233100232,
+      "UAR_pct": 64.45764336559174,
+      "Macro_F1_pct": 64.90672048465879,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          437,
+          92,
+          29,
+          102
+        ],
+        [
+          52,
+          451,
+          194,
+          167
+        ],
+        [
+          14,
+          62,
+          766,
+          170
+        ],
+        [
+          58,
+          106,
+          161,
+          571
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "white",
+      "mode": "post_drop",
+      "signal": "noisy",
+      "test_session": "Session4",
+      "n_clips": 664,
+      "repeats_per_clip": 4,
+      "n_decisions": 2656,
+      "class_support": {
+        "ANG": 186,
+        "HAP": 186,
+        "SAD": 128,
+        "NEU": 164
+      },
+      "WA_pct": 64.269578313253,
+      "UAR_pct": 64.21012408208759,
+      "Macro_F1_pct": 63.481381981676485,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          669,
+          18,
+          7,
+          50
+        ],
+        [
+          203,
+          298,
+          56,
+          187
+        ],
+        [
+          32,
+          19,
+          328,
+          133
+        ],
+        [
+          96,
+          112,
+          36,
+          412
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "white",
+      "mode": "post_drop",
+      "signal": "noisy",
+      "test_session": "Session5",
+      "n_clips": 850,
+      "repeats_per_clip": 4,
+      "n_decisions": 3400,
+      "class_support": {
+        "ANG": 108,
+        "HAP": 294,
+        "SAD": 191,
+        "NEU": 257
+      },
+      "WA_pct": 64.38235294117646,
+      "UAR_pct": 65.5189289061883,
+      "Macro_F1_pct": 64.4449495021987,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          305,
+          34,
+          18,
+          75
+        ],
+        [
+          126,
+          612,
+          116,
+          322
+        ],
+        [
+          24,
+          79,
+          467,
+          194
+        ],
+        [
+          45,
+          101,
+          77,
+          805
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "white",
+      "mode": "prepos_zero_and_attention",
+      "signal": "clean",
+      "test_session": "Session1",
+      "n_clips": 734,
+      "repeats_per_clip": 4,
+      "n_decisions": 2936,
+      "class_support": {
+        "ANG": 140,
+        "HAP": 189,
+        "SAD": 156,
+        "NEU": 249
+      },
+      "WA_pct": 65.9400544959128,
+      "UAR_pct": 65.41414436745762,
+      "Macro_F1_pct": 67.14874181188888,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          380,
+          48,
+          2,
+          130
+        ],
+        [
+          20,
+          454,
+          52,
+          230
+        ],
+        [
+          4,
+          24,
+          386,
+          210
+        ],
+        [
+          24,
+          74,
+          182,
+          716
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "white",
+      "mode": "prepos_zero_and_attention",
+      "signal": "clean",
+      "test_session": "Session2",
+      "n_clips": 745,
+      "repeats_per_clip": 4,
+      "n_decisions": 2980,
+      "class_support": {
+        "ANG": 98,
+        "HAP": 233,
+        "SAD": 150,
+        "NEU": 264
+      },
+      "WA_pct": 67.85234899328859,
+      "UAR_pct": 68.45767774530803,
+      "Macro_F1_pct": 68.01556851857794,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          302,
+          58,
+          0,
+          32
+        ],
+        [
+          114,
+          578,
+          18,
+          222
+        ],
+        [
+          8,
+          74,
+          370,
+          148
+        ],
+        [
+          58,
+          138,
+          88,
+          772
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "white",
+      "mode": "prepos_zero_and_attention",
+      "signal": "clean",
+      "test_session": "Session3",
+      "n_clips": 858,
+      "repeats_per_clip": 4,
+      "n_decisions": 3432,
+      "class_support": {
+        "ANG": 165,
+        "HAP": 216,
+        "SAD": 253,
+        "NEU": 224
+      },
+      "WA_pct": 64.97668997668998,
+      "UAR_pct": 64.50525081299538,
+      "Macro_F1_pct": 64.84441352979071,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          436,
+          96,
+          24,
+          104
+        ],
+        [
+          58,
+          446,
+          186,
+          174
+        ],
+        [
+          16,
+          52,
+          790,
+          154
+        ],
+        [
+          62,
+          112,
+          164,
+          558
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "white",
+      "mode": "prepos_zero_and_attention",
+      "signal": "clean",
+      "test_session": "Session4",
+      "n_clips": 664,
+      "repeats_per_clip": 4,
+      "n_decisions": 2656,
+      "class_support": {
+        "ANG": 186,
+        "HAP": 186,
+        "SAD": 128,
+        "NEU": 164
+      },
+      "WA_pct": 64.83433734939759,
+      "UAR_pct": 64.664470233412,
+      "Macro_F1_pct": 64.06940172492271,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          662,
+          22,
+          10,
+          50
+        ],
+        [
+          202,
+          312,
+          46,
+          184
+        ],
+        [
+          30,
+          18,
+          320,
+          144
+        ],
+        [
+          88,
+          96,
+          44,
+          428
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "white",
+      "mode": "prepos_zero_and_attention",
+      "signal": "clean",
+      "test_session": "Session5",
+      "n_clips": 850,
+      "repeats_per_clip": 4,
+      "n_decisions": 3400,
+      "class_support": {
+        "ANG": 108,
+        "HAP": 294,
+        "SAD": 191,
+        "NEU": 257
+      },
+      "WA_pct": 63.529411764705884,
+      "UAR_pct": 64.539767459556,
+      "Macro_F1_pct": 63.305629025954715,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          302,
+          52,
+          16,
+          62
+        ],
+        [
+          130,
+          578,
+          108,
+          360
+        ],
+        [
+          30,
+          84,
+          434,
+          216
+        ],
+        [
+          42,
+          70,
+          70,
+          846
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "white",
+      "mode": "prepos_zero_and_attention",
+      "signal": "noisy",
+      "test_session": "Session1",
+      "n_clips": 734,
+      "repeats_per_clip": 4,
+      "n_decisions": 2936,
+      "class_support": {
+        "ANG": 140,
+        "HAP": 189,
+        "SAD": 156,
+        "NEU": 249
+      },
+      "WA_pct": 65.22479564032697,
+      "UAR_pct": 64.34823390019173,
+      "Macro_F1_pct": 66.17815004895449,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          388,
+          43,
+          2,
+          127
+        ],
+        [
+          28,
+          440,
+          48,
+          240
+        ],
+        [
+          4,
+          24,
+          347,
+          249
+        ],
+        [
+          31,
+          72,
+          153,
+          740
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "white",
+      "mode": "prepos_zero_and_attention",
+      "signal": "noisy",
+      "test_session": "Session2",
+      "n_clips": 745,
+      "repeats_per_clip": 4,
+      "n_decisions": 2980,
+      "class_support": {
+        "ANG": 98,
+        "HAP": 233,
+        "SAD": 150,
+        "NEU": 264
+      },
+      "WA_pct": 67.08053691275168,
+      "UAR_pct": 67.75379202597934,
+      "Macro_F1_pct": 67.20157958390985,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          300,
+          58,
+          0,
+          34
+        ],
+        [
+          111,
+          570,
+          24,
+          227
+        ],
+        [
+          12,
+          64,
+          367,
+          157
+        ],
+        [
+          72,
+          139,
+          83,
+          762
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "white",
+      "mode": "prepos_zero_and_attention",
+      "signal": "noisy",
+      "test_session": "Session3",
+      "n_clips": 858,
+      "repeats_per_clip": 4,
+      "n_decisions": 3432,
+      "class_support": {
+        "ANG": 165,
+        "HAP": 216,
+        "SAD": 253,
+        "NEU": 224
+      },
+      "WA_pct": 65.20979020979021,
+      "UAR_pct": 64.83496732987223,
+      "Macro_F1_pct": 65.10344285679773,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          438,
+          89,
+          23,
+          110
+        ],
+        [
+          65,
+          440,
+          177,
+          182
+        ],
+        [
+          22,
+          54,
+          761,
+          175
+        ],
+        [
+          62,
+          93,
+          142,
+          599
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "white",
+      "mode": "prepos_zero_and_attention",
+      "signal": "noisy",
+      "test_session": "Session4",
+      "n_clips": 664,
+      "repeats_per_clip": 4,
+      "n_decisions": 2656,
+      "class_support": {
+        "ANG": 186,
+        "HAP": 186,
+        "SAD": 128,
+        "NEU": 164
+      },
+      "WA_pct": 62.5,
+      "UAR_pct": 62.19487864296486,
+      "Macro_F1_pct": 61.40562985568958,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          668,
+          17,
+          6,
+          53
+        ],
+        [
+          233,
+          275,
+          46,
+          190
+        ],
+        [
+          36,
+          17,
+          297,
+          162
+        ],
+        [
+          100,
+          99,
+          37,
+          420
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "white",
+      "mode": "prepos_zero_and_attention",
+      "signal": "noisy",
+      "test_session": "Session5",
+      "n_clips": 850,
+      "repeats_per_clip": 4,
+      "n_decisions": 3400,
+      "class_support": {
+        "ANG": 108,
+        "HAP": 294,
+        "SAD": 191,
+        "NEU": 257
+      },
+      "WA_pct": 62.88235294117647,
+      "UAR_pct": 63.808595612536465,
+      "Macro_F1_pct": 62.5022718246985,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          299,
+          45,
+          12,
+          76
+        ],
+        [
+          140,
+          579,
+          107,
+          350
+        ],
+        [
+          26,
+          92,
+          423,
+          223
+        ],
+        [
+          61,
+          73,
+          57,
+          837
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "rain",
+      "mode": "baseline_all",
+      "signal": "clean",
+      "test_session": "Session1",
+      "n_clips": 734,
+      "repeats_per_clip": 4,
+      "n_decisions": 2936,
+      "class_support": {
+        "ANG": 140,
+        "HAP": 189,
+        "SAD": 156,
+        "NEU": 249
+      },
+      "WA_pct": 69.20980926430518,
+      "UAR_pct": 69.3990369291574,
+      "Macro_F1_pct": 70.30238081314934,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          376,
+          60,
+          8,
+          116
+        ],
+        [
+          20,
+          500,
+          68,
+          168
+        ],
+        [
+          0,
+          24,
+          472,
+          128
+        ],
+        [
+          16,
+          68,
+          228,
+          684
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "rain",
+      "mode": "baseline_all",
+      "signal": "clean",
+      "test_session": "Session2",
+      "n_clips": 745,
+      "repeats_per_clip": 4,
+      "n_decisions": 2980,
+      "class_support": {
+        "ANG": 98,
+        "HAP": 233,
+        "SAD": 150,
+        "NEU": 264
+      },
+      "WA_pct": 70.60402684563758,
+      "UAR_pct": 71.73834805088637,
+      "Macro_F1_pct": 71.03516989282454,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          312,
+          48,
+          0,
+          32
+        ],
+        [
+          96,
+          636,
+          32,
+          168
+        ],
+        [
+          8,
+          64,
+          412,
+          116
+        ],
+        [
+          52,
+          164,
+          96,
+          744
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "rain",
+      "mode": "baseline_all",
+      "signal": "clean",
+      "test_session": "Session3",
+      "n_clips": 858,
+      "repeats_per_clip": 4,
+      "n_decisions": 3432,
+      "class_support": {
+        "ANG": 165,
+        "HAP": 216,
+        "SAD": 253,
+        "NEU": 224
+      },
+      "WA_pct": 65.5011655011655,
+      "UAR_pct": 64.61624526841918,
+      "Macro_F1_pct": 65.10908830093938,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          416,
+          100,
+          32,
+          112
+        ],
+        [
+          36,
+          440,
+          232,
+          156
+        ],
+        [
+          12,
+          60,
+          848,
+          92
+        ],
+        [
+          52,
+          100,
+          200,
+          544
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "rain",
+      "mode": "baseline_all",
+      "signal": "clean",
+      "test_session": "Session4",
+      "n_clips": 664,
+      "repeats_per_clip": 4,
+      "n_decisions": 2656,
+      "class_support": {
+        "ANG": 186,
+        "HAP": 186,
+        "SAD": 128,
+        "NEU": 164
+      },
+      "WA_pct": 66.71686746987952,
+      "UAR_pct": 66.8093733608707,
+      "Macro_F1_pct": 66.22911722167866,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          668,
+          16,
+          8,
+          52
+        ],
+        [
+          172,
+          348,
+          56,
+          168
+        ],
+        [
+          28,
+          20,
+          360,
+          104
+        ],
+        [
+          84,
+          128,
+          48,
+          396
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "rain",
+      "mode": "baseline_all",
+      "signal": "clean",
+      "test_session": "Session5",
+      "n_clips": 850,
+      "repeats_per_clip": 4,
+      "n_decisions": 3400,
+      "class_support": {
+        "ANG": 108,
+        "HAP": 294,
+        "SAD": 191,
+        "NEU": 257
+      },
+      "WA_pct": 66.0,
+      "UAR_pct": 66.95042962191815,
+      "Macro_F1_pct": 65.9671471538468,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          304,
+          44,
+          16,
+          68
+        ],
+        [
+          116,
+          628,
+          136,
+          296
+        ],
+        [
+          24,
+          88,
+          488,
+          164
+        ],
+        [
+          28,
+          80,
+          96,
+          824
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "rain",
+      "mode": "baseline_all",
+      "signal": "noisy",
+      "test_session": "Session1",
+      "n_clips": 734,
+      "repeats_per_clip": 4,
+      "n_decisions": 2936,
+      "class_support": {
+        "ANG": 140,
+        "HAP": 189,
+        "SAD": 156,
+        "NEU": 249
+      },
+      "WA_pct": 67.60899182561307,
+      "UAR_pct": 67.7894085499507,
+      "Macro_F1_pct": 68.88897809169886,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          381,
+          47,
+          6,
+          126
+        ],
+        [
+          23,
+          492,
+          59,
+          182
+        ],
+        [
+          2,
+          24,
+          441,
+          157
+        ],
+        [
+          23,
+          102,
+          200,
+          671
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "rain",
+      "mode": "baseline_all",
+      "signal": "noisy",
+      "test_session": "Session2",
+      "n_clips": 745,
+      "repeats_per_clip": 4,
+      "n_decisions": 2980,
+      "class_support": {
+        "ANG": 98,
+        "HAP": 233,
+        "SAD": 150,
+        "NEU": 264
+      },
+      "WA_pct": 68.75838926174497,
+      "UAR_pct": 69.05829217660532,
+      "Macro_F1_pct": 69.00148065581479,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          296,
+          60,
+          0,
+          36
+        ],
+        [
+          96,
+          625,
+          30,
+          181
+        ],
+        [
+          8,
+          72,
+          373,
+          147
+        ],
+        [
+          45,
+          174,
+          82,
+          755
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "rain",
+      "mode": "baseline_all",
+      "signal": "noisy",
+      "test_session": "Session3",
+      "n_clips": 858,
+      "repeats_per_clip": 4,
+      "n_decisions": 3432,
+      "class_support": {
+        "ANG": 165,
+        "HAP": 216,
+        "SAD": 253,
+        "NEU": 224
+      },
+      "WA_pct": 65.44289044289044,
+      "UAR_pct": 64.92912186696154,
+      "Macro_F1_pct": 65.4002706752628,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          425,
+          92,
+          30,
+          113
+        ],
+        [
+          48,
+          453,
+          202,
+          161
+        ],
+        [
+          19,
+          56,
+          765,
+          172
+        ],
+        [
+          57,
+          84,
+          152,
+          603
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "rain",
+      "mode": "baseline_all",
+      "signal": "noisy",
+      "test_session": "Session4",
+      "n_clips": 664,
+      "repeats_per_clip": 4,
+      "n_decisions": 2656,
+      "class_support": {
+        "ANG": 186,
+        "HAP": 186,
+        "SAD": 128,
+        "NEU": 164
+      },
+      "WA_pct": 65.88855421686748,
+      "UAR_pct": 65.82190040650406,
+      "Macro_F1_pct": 65.19296783929181,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          672,
+          12,
+          7,
+          53
+        ],
+        [
+          195,
+          320,
+          53,
+          176
+        ],
+        [
+          26,
+          17,
+          336,
+          133
+        ],
+        [
+          77,
+          116,
+          41,
+          422
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "rain",
+      "mode": "baseline_all",
+      "signal": "noisy",
+      "test_session": "Session5",
+      "n_clips": 850,
+      "repeats_per_clip": 4,
+      "n_decisions": 3400,
+      "class_support": {
+        "ANG": 108,
+        "HAP": 294,
+        "SAD": 191,
+        "NEU": 257
+      },
+      "WA_pct": 66.94117647058823,
+      "UAR_pct": 67.27879521579537,
+      "Macro_F1_pct": 66.95941111734277,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          299,
+          43,
+          18,
+          72
+        ],
+        [
+          94,
+          668,
+          111,
+          303
+        ],
+        [
+          17,
+          89,
+          469,
+          189
+        ],
+        [
+          32,
+          89,
+          67,
+          840
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "rain",
+      "mode": "post_drop",
+      "signal": "clean",
+      "test_session": "Session1",
+      "n_clips": 734,
+      "repeats_per_clip": 4,
+      "n_decisions": 2936,
+      "class_support": {
+        "ANG": 140,
+        "HAP": 189,
+        "SAD": 156,
+        "NEU": 249
+      },
+      "WA_pct": 67.09809264305177,
+      "UAR_pct": 67.51166448455605,
+      "Macro_F1_pct": 68.32452227081038,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          376,
+          58,
+          8,
+          118
+        ],
+        [
+          24,
+          496,
+          62,
+          174
+        ],
+        [
+          6,
+          22,
+          452,
+          144
+        ],
+        [
+          24,
+          106,
+          220,
+          646
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "rain",
+      "mode": "post_drop",
+      "signal": "clean",
+      "test_session": "Session2",
+      "n_clips": 745,
+      "repeats_per_clip": 4,
+      "n_decisions": 2980,
+      "class_support": {
+        "ANG": 98,
+        "HAP": 233,
+        "SAD": 150,
+        "NEU": 264
+      },
+      "WA_pct": 69.32885906040268,
+      "UAR_pct": 70.1018717768028,
+      "Macro_F1_pct": 69.62839586420881,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          298,
+          60,
+          4,
+          30
+        ],
+        [
+          100,
+          626,
+          28,
+          178
+        ],
+        [
+          10,
+          76,
+          404,
+          110
+        ],
+        [
+          54,
+          176,
+          88,
+          738
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "rain",
+      "mode": "post_drop",
+      "signal": "clean",
+      "test_session": "Session3",
+      "n_clips": 858,
+      "repeats_per_clip": 4,
+      "n_decisions": 3432,
+      "class_support": {
+        "ANG": 165,
+        "HAP": 216,
+        "SAD": 253,
+        "NEU": 224
+      },
+      "WA_pct": 65.15151515151516,
+      "UAR_pct": 64.47694465357509,
+      "Macro_F1_pct": 64.9420303568848,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          426,
+          102,
+          34,
+          98
+        ],
+        [
+          46,
+          446,
+          224,
+          148
+        ],
+        [
+          12,
+          62,
+          820,
+          118
+        ],
+        [
+          52,
+          116,
+          184,
+          544
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "rain",
+      "mode": "post_drop",
+      "signal": "clean",
+      "test_session": "Session4",
+      "n_clips": 664,
+      "repeats_per_clip": 4,
+      "n_decisions": 2656,
+      "class_support": {
+        "ANG": 186,
+        "HAP": 186,
+        "SAD": 128,
+        "NEU": 164
+      },
+      "WA_pct": 65.36144578313252,
+      "UAR_pct": 65.41698424796746,
+      "Macro_F1_pct": 64.72030475582513,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          662,
+          20,
+          10,
+          52
+        ],
+        [
+          184,
+          330,
+          64,
+          166
+        ],
+        [
+          24,
+          22,
+          348,
+          118
+        ],
+        [
+          94,
+          116,
+          50,
+          396
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "rain",
+      "mode": "post_drop",
+      "signal": "clean",
+      "test_session": "Session5",
+      "n_clips": 850,
+      "repeats_per_clip": 4,
+      "n_decisions": 3400,
+      "class_support": {
+        "ANG": 108,
+        "HAP": 294,
+        "SAD": 191,
+        "NEU": 257
+      },
+      "WA_pct": 64.88235294117646,
+      "UAR_pct": 65.8510382675331,
+      "Macro_F1_pct": 64.80509548394794,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          298,
+          44,
+          18,
+          72
+        ],
+        [
+          126,
+          614,
+          124,
+          312
+        ],
+        [
+          26,
+          82,
+          486,
+          170
+        ],
+        [
+          36,
+          94,
+          90,
+          808
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "rain",
+      "mode": "post_drop",
+      "signal": "noisy",
+      "test_session": "Session1",
+      "n_clips": 734,
+      "repeats_per_clip": 4,
+      "n_decisions": 2936,
+      "class_support": {
+        "ANG": 140,
+        "HAP": 189,
+        "SAD": 156,
+        "NEU": 249
+      },
+      "WA_pct": 66.34877384196186,
+      "UAR_pct": 66.8645154488528,
+      "Macro_F1_pct": 67.83541677012343,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          384,
+          53,
+          4,
+          119
+        ],
+        [
+          18,
+          487,
+          55,
+          196
+        ],
+        [
+          4,
+          25,
+          440,
+          155
+        ],
+        [
+          31,
+          127,
+          201,
+          637
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "rain",
+      "mode": "post_drop",
+      "signal": "noisy",
+      "test_session": "Session2",
+      "n_clips": 745,
+      "repeats_per_clip": 4,
+      "n_decisions": 2980,
+      "class_support": {
+        "ANG": 98,
+        "HAP": 233,
+        "SAD": 150,
+        "NEU": 264
+      },
+      "WA_pct": 68.75838926174497,
+      "UAR_pct": 69.39674853554375,
+      "Macro_F1_pct": 69.02263966048551,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          299,
+          55,
+          2,
+          36
+        ],
+        [
+          108,
+          620,
+          26,
+          178
+        ],
+        [
+          8,
+          74,
+          386,
+          132
+        ],
+        [
+          49,
+          176,
+          87,
+          744
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "rain",
+      "mode": "post_drop",
+      "signal": "noisy",
+      "test_session": "Session3",
+      "n_clips": 858,
+      "repeats_per_clip": 4,
+      "n_decisions": 3432,
+      "class_support": {
+        "ANG": 165,
+        "HAP": 216,
+        "SAD": 253,
+        "NEU": 224
+      },
+      "WA_pct": 64.65617715617715,
+      "UAR_pct": 64.1287355961269,
+      "Macro_F1_pct": 64.65574810428348,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          425,
+          98,
+          31,
+          106
+        ],
+        [
+          47,
+          457,
+          200,
+          160
+        ],
+        [
+          12,
+          57,
+          781,
+          162
+        ],
+        [
+          58,
+          110,
+          172,
+          556
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "rain",
+      "mode": "post_drop",
+      "signal": "noisy",
+      "test_session": "Session4",
+      "n_clips": 664,
+      "repeats_per_clip": 4,
+      "n_decisions": 2656,
+      "class_support": {
+        "ANG": 186,
+        "HAP": 186,
+        "SAD": 128,
+        "NEU": 164
+      },
+      "WA_pct": 64.34487951807229,
+      "UAR_pct": 64.29876512096774,
+      "Macro_F1_pct": 63.61988179341353,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          665,
+          20,
+          8,
+          51
+        ],
+        [
+          199,
+          304,
+          56,
+          185
+        ],
+        [
+          29,
+          20,
+          330,
+          133
+        ],
+        [
+          92,
+          116,
+          38,
+          410
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "rain",
+      "mode": "post_drop",
+      "signal": "noisy",
+      "test_session": "Session5",
+      "n_clips": 850,
+      "repeats_per_clip": 4,
+      "n_decisions": 3400,
+      "class_support": {
+        "ANG": 108,
+        "HAP": 294,
+        "SAD": 191,
+        "NEU": 257
+      },
+      "WA_pct": 64.82352941176471,
+      "UAR_pct": 65.88462818788385,
+      "Macro_F1_pct": 65.02824155574886,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          302,
+          36,
+          18,
+          76
+        ],
+        [
+          112,
+          620,
+          117,
+          327
+        ],
+        [
+          22,
+          80,
+          482,
+          180
+        ],
+        [
+          45,
+          108,
+          75,
+          800
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "rain",
+      "mode": "prepos_zero_and_attention",
+      "signal": "clean",
+      "test_session": "Session1",
+      "n_clips": 734,
+      "repeats_per_clip": 4,
+      "n_decisions": 2936,
+      "class_support": {
+        "ANG": 140,
+        "HAP": 189,
+        "SAD": 156,
+        "NEU": 249
+      },
+      "WA_pct": 65.9400544959128,
+      "UAR_pct": 65.41414436745762,
+      "Macro_F1_pct": 67.14874181188888,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          380,
+          48,
+          2,
+          130
+        ],
+        [
+          20,
+          454,
+          52,
+          230
+        ],
+        [
+          4,
+          24,
+          386,
+          210
+        ],
+        [
+          24,
+          74,
+          182,
+          716
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "rain",
+      "mode": "prepos_zero_and_attention",
+      "signal": "clean",
+      "test_session": "Session2",
+      "n_clips": 745,
+      "repeats_per_clip": 4,
+      "n_decisions": 2980,
+      "class_support": {
+        "ANG": 98,
+        "HAP": 233,
+        "SAD": 150,
+        "NEU": 264
+      },
+      "WA_pct": 67.85234899328859,
+      "UAR_pct": 68.45767774530803,
+      "Macro_F1_pct": 68.01556851857794,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          302,
+          58,
+          0,
+          32
+        ],
+        [
+          114,
+          578,
+          18,
+          222
+        ],
+        [
+          8,
+          74,
+          370,
+          148
+        ],
+        [
+          58,
+          138,
+          88,
+          772
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "rain",
+      "mode": "prepos_zero_and_attention",
+      "signal": "clean",
+      "test_session": "Session3",
+      "n_clips": 858,
+      "repeats_per_clip": 4,
+      "n_decisions": 3432,
+      "class_support": {
+        "ANG": 165,
+        "HAP": 216,
+        "SAD": 253,
+        "NEU": 224
+      },
+      "WA_pct": 64.97668997668998,
+      "UAR_pct": 64.50525081299538,
+      "Macro_F1_pct": 64.84441352979071,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          436,
+          96,
+          24,
+          104
+        ],
+        [
+          58,
+          446,
+          186,
+          174
+        ],
+        [
+          16,
+          52,
+          790,
+          154
+        ],
+        [
+          62,
+          112,
+          164,
+          558
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "rain",
+      "mode": "prepos_zero_and_attention",
+      "signal": "clean",
+      "test_session": "Session4",
+      "n_clips": 664,
+      "repeats_per_clip": 4,
+      "n_decisions": 2656,
+      "class_support": {
+        "ANG": 186,
+        "HAP": 186,
+        "SAD": 128,
+        "NEU": 164
+      },
+      "WA_pct": 64.83433734939759,
+      "UAR_pct": 64.664470233412,
+      "Macro_F1_pct": 64.06940172492271,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          662,
+          22,
+          10,
+          50
+        ],
+        [
+          202,
+          312,
+          46,
+          184
+        ],
+        [
+          30,
+          18,
+          320,
+          144
+        ],
+        [
+          88,
+          96,
+          44,
+          428
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "rain",
+      "mode": "prepos_zero_and_attention",
+      "signal": "clean",
+      "test_session": "Session5",
+      "n_clips": 850,
+      "repeats_per_clip": 4,
+      "n_decisions": 3400,
+      "class_support": {
+        "ANG": 108,
+        "HAP": 294,
+        "SAD": 191,
+        "NEU": 257
+      },
+      "WA_pct": 63.529411764705884,
+      "UAR_pct": 64.539767459556,
+      "Macro_F1_pct": 63.305629025954715,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          302,
+          52,
+          16,
+          62
+        ],
+        [
+          130,
+          578,
+          108,
+          360
+        ],
+        [
+          30,
+          84,
+          434,
+          216
+        ],
+        [
+          42,
+          70,
+          70,
+          846
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "rain",
+      "mode": "prepos_zero_and_attention",
+      "signal": "noisy",
+      "test_session": "Session1",
+      "n_clips": 734,
+      "repeats_per_clip": 4,
+      "n_decisions": 2936,
+      "class_support": {
+        "ANG": 140,
+        "HAP": 189,
+        "SAD": 156,
+        "NEU": 249
+      },
+      "WA_pct": 64.95231607629428,
+      "UAR_pct": 64.27536305171847,
+      "Macro_F1_pct": 66.10809096883744,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          385,
+          45,
+          2,
+          128
+        ],
+        [
+          24,
+          439,
+          47,
+          246
+        ],
+        [
+          4,
+          24,
+          360,
+          236
+        ],
+        [
+          28,
+          76,
+          169,
+          723
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "rain",
+      "mode": "prepos_zero_and_attention",
+      "signal": "noisy",
+      "test_session": "Session2",
+      "n_clips": 745,
+      "repeats_per_clip": 4,
+      "n_decisions": 2980,
+      "class_support": {
+        "ANG": 98,
+        "HAP": 233,
+        "SAD": 150,
+        "NEU": 264
+      },
+      "WA_pct": 67.11409395973155,
+      "UAR_pct": 67.62336078110526,
+      "Macro_F1_pct": 67.31189623988756,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          296,
+          61,
+          0,
+          35
+        ],
+        [
+          107,
+          572,
+          22,
+          231
+        ],
+        [
+          10,
+          65,
+          367,
+          158
+        ],
+        [
+          63,
+          144,
+          84,
+          765
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "rain",
+      "mode": "prepos_zero_and_attention",
+      "signal": "noisy",
+      "test_session": "Session3",
+      "n_clips": 858,
+      "repeats_per_clip": 4,
+      "n_decisions": 3432,
+      "class_support": {
+        "ANG": 165,
+        "HAP": 216,
+        "SAD": 253,
+        "NEU": 224
+      },
+      "WA_pct": 64.86013986013987,
+      "UAR_pct": 64.3758234519104,
+      "Macro_F1_pct": 64.73554748029396,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          428,
+          95,
+          24,
+          113
+        ],
+        [
+          60,
+          441,
+          176,
+          187
+        ],
+        [
+          20,
+          51,
+          769,
+          172
+        ],
+        [
+          60,
+          98,
+          150,
+          588
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "rain",
+      "mode": "prepos_zero_and_attention",
+      "signal": "noisy",
+      "test_session": "Session4",
+      "n_clips": 664,
+      "repeats_per_clip": 4,
+      "n_decisions": 2656,
+      "class_support": {
+        "ANG": 186,
+        "HAP": 186,
+        "SAD": 128,
+        "NEU": 164
+      },
+      "WA_pct": 62.9894578313253,
+      "UAR_pct": 62.7449986067401,
+      "Macro_F1_pct": 61.91458388737045,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          664,
+          18,
+          6,
+          56
+        ],
+        [
+          232,
+          274,
+          45,
+          193
+        ],
+        [
+          32,
+          18,
+          300,
+          162
+        ],
+        [
+          93,
+          90,
+          38,
+          435
+        ]
+      ]
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "rain",
+      "mode": "prepos_zero_and_attention",
+      "signal": "noisy",
+      "test_session": "Session5",
+      "n_clips": 850,
+      "repeats_per_clip": 4,
+      "n_decisions": 3400,
+      "class_support": {
+        "ANG": 108,
+        "HAP": 294,
+        "SAD": 191,
+        "NEU": 257
+      },
+      "WA_pct": 62.55882352941177,
+      "UAR_pct": 63.224776944004326,
+      "Macro_F1_pct": 62.034940322215704,
+      "classes": [
+        "ANG",
+        "HAP",
+        "SAD",
+        "NEU"
+      ],
+      "confusion_matrix": [
+        [
+          288,
+          51,
+          12,
+          81
+        ],
+        [
+          135,
+          570,
+          111,
+          360
+        ],
+        [
+          28,
+          86,
+          426,
+          224
+        ],
+        [
+          60,
+          65,
+          60,
+          843
+        ]
+      ]
+    }
+  ],
+  "fold_statistics": [
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "white",
+      "mode": "baseline_all",
+      "signal": "clean",
+      "n_folds": 5,
+      "WA_pct_fold_mean": 67.60637381619756,
+      "WA_pct_fold_std_pp": 2.2000278037075063,
+      "UAR_pct_fold_mean": 67.90268664625036,
+      "UAR_pct_fold_std_pp": 2.731949253301978,
+      "Macro_F1_pct_fold_mean": 67.72858067648774,
+      "Macro_F1_pct_fold_std_pp": 2.7281293225221823
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "white",
+      "mode": "baseline_all",
+      "signal": "noisy",
+      "n_folds": 5,
+      "WA_pct_fold_mean": 66.89540587518317,
+      "WA_pct_fold_std_pp": 1.5517331952075557,
+      "UAR_pct_fold_mean": 66.97920988905427,
+      "UAR_pct_fold_std_pp": 1.8863319241826757,
+      "Macro_F1_pct_fold_mean": 67.04451559295121,
+      "Macro_F1_pct_fold_std_pp": 2.000162121588652
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "white",
+      "mode": "post_drop",
+      "signal": "clean",
+      "n_folds": 5,
+      "WA_pct_fold_mean": 66.36445311585572,
+      "WA_pct_fold_std_pp": 1.8708148426921625,
+      "UAR_pct_fold_mean": 66.6717006860869,
+      "UAR_pct_fold_std_pp": 2.209998138114741,
+      "Macro_F1_pct_fold_mean": 66.48406974633541,
+      "Macro_F1_pct_fold_std_pp": 2.322808602990871
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "white",
+      "mode": "post_drop",
+      "signal": "noisy",
+      "n_folds": 5,
+      "WA_pct_fold_mean": 65.68436171114301,
+      "WA_pct_fold_std_pp": 1.8347224110235696,
+      "UAR_pct_fold_mean": 66.07439727828424,
+      "UAR_pct_fold_std_pp": 2.113121472579622,
+      "Macro_F1_pct_fold_mean": 65.91255049189398,
+      "Macro_F1_pct_fold_std_pp": 2.3334006006725074
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "white",
+      "mode": "prepos_zero_and_attention",
+      "signal": "clean",
+      "n_folds": 5,
+      "WA_pct_fold_mean": 65.42656851599897,
+      "WA_pct_fold_std_pp": 1.6047126665987022,
+      "UAR_pct_fold_mean": 65.5162621237458,
+      "UAR_pct_fold_std_pp": 1.685496144983318,
+      "Macro_F1_pct_fold_mean": 65.476750922227,
+      "Macro_F1_pct_fold_std_pp": 2.020853838860729
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "white",
+      "mode": "prepos_zero_and_attention",
+      "signal": "noisy",
+      "n_folds": 5,
+      "WA_pct_fold_mean": 64.57949514080907,
+      "WA_pct_fold_std_pp": 1.8890133827003552,
+      "UAR_pct_fold_mean": 64.58809350230892,
+      "UAR_pct_fold_std_pp": 2.029483972674923,
+      "Macro_F1_pct_fold_mean": 64.47821483401003,
+      "Macro_F1_pct_fold_std_pp": 2.4516593667112367
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "rain",
+      "mode": "baseline_all",
+      "signal": "clean",
+      "n_folds": 5,
+      "WA_pct_fold_mean": 67.60637381619756,
+      "WA_pct_fold_std_pp": 2.2000278037075063,
+      "UAR_pct_fold_mean": 67.90268664625036,
+      "UAR_pct_fold_std_pp": 2.731949253301978,
+      "Macro_F1_pct_fold_mean": 67.72858067648774,
+      "Macro_F1_pct_fold_std_pp": 2.7281293225221823
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "rain",
+      "mode": "baseline_all",
+      "signal": "noisy",
+      "n_folds": 5,
+      "WA_pct_fold_mean": 66.92800044354084,
+      "WA_pct_fold_std_pp": 1.3323143649425815,
+      "UAR_pct_fold_mean": 66.97550364316339,
+      "UAR_pct_fold_std_pp": 1.6287198847531439,
+      "Macro_F1_pct_fold_mean": 67.08862167588221,
+      "Macro_F1_pct_fold_std_pp": 1.8276378634039763
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "rain",
+      "mode": "post_drop",
+      "signal": "clean",
+      "n_folds": 5,
+      "WA_pct_fold_mean": 66.36445311585572,
+      "WA_pct_fold_std_pp": 1.8708148426921625,
+      "UAR_pct_fold_mean": 66.6717006860869,
+      "UAR_pct_fold_std_pp": 2.209998138114741,
+      "Macro_F1_pct_fold_mean": 66.48406974633541,
+      "Macro_F1_pct_fold_std_pp": 2.322808602990871
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "rain",
+      "mode": "post_drop",
+      "signal": "noisy",
+      "n_folds": 5,
+      "WA_pct_fold_mean": 65.7863498379442,
+      "WA_pct_fold_std_pp": 1.8324498112959227,
+      "UAR_pct_fold_mean": 66.11467857787501,
+      "UAR_pct_fold_std_pp": 2.158047319440424,
+      "Macro_F1_pct_fold_mean": 66.03238557681097,
+      "Macro_F1_pct_fold_std_pp": 2.286708957196927
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "rain",
+      "mode": "prepos_zero_and_attention",
+      "signal": "clean",
+      "n_folds": 5,
+      "WA_pct_fold_mean": 65.42656851599897,
+      "WA_pct_fold_std_pp": 1.6047126665987022,
+      "UAR_pct_fold_mean": 65.5162621237458,
+      "UAR_pct_fold_std_pp": 1.685496144983318,
+      "Macro_F1_pct_fold_mean": 65.476750922227,
+      "Macro_F1_pct_fold_std_pp": 2.020853838860729
+    },
+    {
+      "dataset": "IEMOCAP",
+      "protocol": "native_4class_loso",
+      "head_corpus": "iemocap_in_domain",
+      "noise": "rain",
+      "mode": "prepos_zero_and_attention",
+      "signal": "noisy",
+      "n_folds": 5,
+      "WA_pct_fold_mean": 64.49496625138056,
+      "WA_pct_fold_std_pp": 1.8177977625567154,
+      "UAR_pct_fold_mean": 64.44886456709571,
+      "UAR_pct_fold_std_pp": 1.9048893480311895,
+      "Macro_F1_pct_fold_mean": 64.42101177972103,
+      "Macro_F1_pct_fold_std_pp": 2.4123587854624517
+    }
+  ]
+}
