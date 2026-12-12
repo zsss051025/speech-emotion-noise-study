@@ -27,6 +27,8 @@
 
 IEMOCAP 两个前端均评估通过配对选窗的 3,851 条录音，采用五折留一会话。CREMA-D 保留 2,727 条录音、91 位说话人，采用五折说话人隔离。RAVDESS 是单次 8 位演员留出，完整六分类与四类重解码见附录。结论适用于配对活动窗、窗内 0 dB、噪声窗已知和两种已测噪声。IEMOCAP 列入 emotion2vec 无标签预训练，CREMA-D 未列入论文披露的预训练语料。 [emotion2vec 原论文](https://aclanthology.org/2024.findings-acl.931/)
 
+CREMA-D 五个留出折的含噪 WA 均提高。按说话人整簇重抽的配对 95% 区间为白噪 [+2.68, +4.86]、ESC-50 雨声 [+3.06, +5.29] 个百分点。IEMOCAP 白噪下，emotion2vec 强隔离纠正 617 次判定，同时引入 614 次错误。每条录音有四次配对判定。[完整配对分析与重算方法](docs/RESULTS_APPENDIX.md#强隔离相对编码后丢弃的含噪配对分析)
+
 [阶段一总体统计](results/stage1/overall_metrics.csv) · [阶段二总体统计](results/stage2/overall_metrics.csv) · [阶段二折间统计](results/stage2/fold_statistics.csv)
 
 ## 环境与输入
